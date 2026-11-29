@@ -1,541 +1,448 @@
 <!DOCTYPE html>
 <html lang="hy">
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Ալբերտ և Էսթեր</title>
+    <title>Արամ և Մարի - Հարսանյաց Հրավեր</title>
 
     <meta name="description" content="Սիրով հրավիրում ենք Ձեզ մեր հարսանյաց արարողությանը:">
+
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://naiva.am/invite/chess-invitation-3?gt=None">
-    <meta property="og:title" content="Հարսանյաց հրավեր՝ Ալբերտ և Էսթեր">
-    <meta property="og:description" content="Սիրով հրավիրում ենք Ձեզ մեր հարսանյաց արարողությանը: 12.06.2026">
-    <meta property="og:image" content="https://i.pinimg.com/736x/d6/75/63/d6756371757f1b22cf84a2006bbf703f.jpg">
+    <meta property="og:url" content="https://naiva.am/invite/love-invitation?gt=None" />
+    <meta property="og:title" content="Հարսանյաց հրավեր՝ Արամ և Մարի">
+    <meta property="og:description" content="Սիրով հրավիրում ենք Ձեզ մեր հարսանյաց արարողությանը:">
+    <meta property="og:image" content="https://i.pinimg.com/1200x/c5/31/a4/c531a4370f05a8d8dfc95d97ff7a619c.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://naiva.am/invite/chess-invitation-3?gt=None">
-    <meta property="twitter:title" content="Հարսանյաց հրավեր՝ Ալբերտ և Էսթեր">
-    <meta property="twitter:description" content="Սիրով հրավիրում ենք Ձեզ մեր հարսանյաց արարողությանը:">
-    <meta property="twitter:image" content="https://i.pinimg.com/736x/d6/75/63/d6756371757f1b22cf84a2006bbf703f.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://naiva.am/invite/love-invitation?gt=None">
+    <meta name="twitter:title" content="Հարսանյաց հրավեր՝ Արամ և Մարի">
+    <meta name="twitter:description" content="Սիրով հրավիրում ենք Ձեզ մեր հարսանյաց արարողությանը:">
+    <meta name="twitter:image" content="https://i.pinimg.com/1200x/c5/31/a4/c531a4370f05a8d8dfc95d97ff7a619c.jpg">
+
+    <!-- Վիդեոյի նկարը նախապես բեռնում ենք, որ սպիտակ էկրան չլինի -->
+    <link rel="preload" as="image" href="/static/videoframe_1.jpg">
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+Armenian:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+Armenian:wght@100..900&family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <!-- Google Fonts setup -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
 
-    <style>
-        /* ─── Base ─── */
-        *, *::before, *::after { box-sizing: border-box; }
-        * {
-          box-sizing: border-box;
-        }
-        html {
-          overflow-x: hidden;
-          width: 100vw;
-        }
+<style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #000; color: white; }
+        .cursive { font-family: 'Playfair Display', serif; font-style: italic; }
 
-        body {
-          font-family: 'Montserrat', sans-serif;
-          background-color: #DEDDD0;
-          color: white;
-          margin: 0;
-          overflow-x: hidden;
-          width: 100%;
-          position: relative;
+        /* Օրացույցի սիրտը */
+        .heart-select { position: relative; display: inline-block; }
+        .heart-select::after {
+            content: ''; position: absolute; top: 50%; left: 50%;
+            width: 40px; height: 40px; border: 1px solid rgba(255,255,255,0.6);
+            border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+            transform: translate(-50%, -50%) rotate(-15deg);
         }
 
-        body.open {
-            overflow-y: auto;
-            height: auto;
+        @keyframes soft-pulse {
+            0%, 100% { transform: scale(1); opacity: 0.9; text-shadow: 0 0 10px rgba(255,255,255,0.2); }
+            50% { transform: scale(1.05); opacity: 1; text-shadow: 0 0 20px rgba(255,255,255,0.5); }
         }
+        .animate-name { animation: soft-pulse 4s ease-in-out infinite; animation-delay: 1.5s; }
 
-        /* ─── Cursive helper ─── */
-        .cursive { font-family: 'Great Vibes', cursive; }
+        /* Ֆոնային շերտերի սահուն անցում (crossfade, առանց blur-ի) */
+        .bg-layer { transition: opacity 1s ease-in-out, transform 0.2s linear; }
 
-        /* ─── Reveal animation ─── */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
+    .char {
+        display: inline-block;
+        opacity: 0;
+        transform: translateX(-15px);
+        transition: all 2s ease-out;
+    }
 
-        /* ─── Music button spin ─── */
-        @keyframes spin {
-            from { transform: rotate(0deg); }
-            to   { transform: rotate(360deg); }
-        }
-        .music-playing { animation: spin 8s linear infinite; }
+    /* Երբ reveal դասը ավելանում է JS-ով */
+    .reveal .char {
+        opacity: 1;
+        transform: translateX(0);
+    }
 
-        /* ─── Heart beat ─── */
-        @keyframes heartBeat {
-            0%,100% { transform: scale(1); }
-            14%,42%  { transform: scale(1.1); }
-        }
-        .heart-beat-anim { animation: heartBeat 2s infinite; }
+    /* Բառերը փաթաթում ենք, որ տողադարձը չփչանա */
+    .word {
+        display: inline-block;
+        white-space: nowrap;
+    }
 
-        /* ─── Countdown grid ─── */
-        #countdown-container {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 8px;
-            width: 100%;
-            max-width: 320px;
-        }
-        .countdown-cell {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
-        }
-        .countdown-number {
-            font-size: clamp(1.8rem, 6vw, 2.5rem);
-            font-weight: 300;
-            line-height: 1;
-            letter-spacing: -0.02em;
-        }
-        .countdown-label {
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            opacity: 0.5;
-        }
-
-        /* ─── Gallery slider ─── */
-        .gallery-track {
-            display: flex;
-            gap: 15px;
-            overflow-x: auto;
-            padding: 10px 24px 30px;
-            scroll-snap-type: x mandatory;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-            cursor: grab;
-        }
-        .gallery-track::-webkit-scrollbar { display: none; }
-        .gallery-track:active { cursor: grabbing; }
-        .gallery-item {
-            flex: 0 0 85%;
-            aspect-ratio: 3/5;
-            border-radius: 24px;
-            overflow: hidden;
-            scroll-snap-align: center;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-            transition: transform 0.3s ease;
-        }
-        .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-        @media (min-width: 768px) {
-            .gallery-track { max-width: 1200px; margin: 0 auto; gap: 25px; }
-            .gallery-item { flex: 0 0 calc(33.333% - 20px); scroll-snap-align: start; }
-            .gallery-item:hover { transform: translateY(-8px); }
-        }
-
-        /* ─── Envelope ─── */
-        #envelope-container {
-            position: fixed;
-            inset: 0;
-            width: 100dvw;
-            height: 100dvh;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 50;
-        }
-        #envelope-container > div {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        #env-front {
-            position: absolute;
-            top: 0; left: 0.5%;
-            width: 100%; height: 50dvh;
-            object-fit: cover;
-            object-position: center bottom;
-            transform-origin: top center;
-            transition: transform 1s ease, opacity 1s ease;
-        }
-        #env-back {
-            position: absolute;
-            bottom: 0; left: 0;
-            width: 100%; height: 50dvh;
-            object-fit: cover;
-            object-position: center top;
-            transform-origin: bottom center;
-            transition: transform 1s ease, opacity 1s ease;
-        }
-        #env-seal {
-            position: absolute;
-            top: calc(48%);
-            left: 50%;
-            width: min(380px, 54vw);
-            transform: translate(-49%, -50%);
-            transform-origin: center;
-            transition: transform 0.6s ease, opacity 0.6s ease;
-            cursor: pointer;
-            z-index: 30;
-        }
-
-        /* Envelope open states */
-        #env-front.open-anim { transform: translateY(-100%); opacity: 0; }
-        #env-back.open-anim  { transform: translateY(100%);  opacity: 0; }
-        #env-seal.open-anim  { transform: translate(-49%, -50%) scale(0); opacity: 0; }
-
-        /* ─── Main content transition ─── */
-        .main-content {
-            position: relative;
-            width: 100%;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 1200ms ease 400ms, visibility 1200ms ease 400ms;
-            z-index: 5;
-        }
-        body.open .main-content {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        /* ─── RSVP success ─── */
-        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-        .animate-fadeIn { animation: fadeIn 0.8s ease forwards; }
-        @font-face {
-    font-family: 'Gayane-Reg';
-    src: url('/static/font/GAA_Gayane_Reg.otf');
-  }
-@font-face { font-family: 'SHK-Dzeragir'; src: url('/static/font/SHK_Dzeragir.otf'); }
-
-        /* Տառատեսակի ներմուծումը */
-@font-face {
-    font-family: 'SHK-Dzeragir';
-    src: url('/static/font/SHK_Dzeragir.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
+   /* Նկարները սկզբում թեքված են ու էկրանից դուրս */
+[data-aos="fade-photo-left"] {
+    opacity: 0;
+    transform: translate(-100px, 50px) rotate(-12deg) scale(0.8);
 }
 
-/* Թվերի թիրախավորումը */
-#days, #hours, #minutes, #seconds {
-    font-family: 'SHK-Dzeragir', sans-serif !important;
-    font-weight: normal !important; /* Չեզոքացնում է font-extralight-ը */
+[data-aos="fade-photo-right"] {
+    opacity: 0;
+    transform: translate(100px, -50px) rotate(12deg) scale(0.8);
 }
+
+/* Երբ սքրոլլով հասնում ենք, դառնում են ուղիղ ու գալիս են իրենց տեղը */
+[data-aos="fade-photo-left"].aos-animate,
+[data-aos="fade-photo-right"].aos-animate {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+}
+
+/* Սքրոլլի առաջընթացի բարակ գիծ */
+#scrollProgress {
+    position: fixed;
+    top: 0; left: 0;
+    height: 2px;
+    width: 0%;
+    background: linear-gradient(90deg, transparent, #EFE9DE, transparent);
+    z-index: 60;
+    transition: width 0.1s linear;
+}
+
+/* Փայլող մասնիկներ (sparkles) */
+#particles {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.sparkle {
+    position: absolute;
+    bottom: -10px;
+    width: 4px;
+    height: 4px;
+    background: #EFE9DE;
+    border-radius: 50%;
+    opacity: 0;
+    animation-name: sparkle-float;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    box-shadow: 0 0 6px 1px rgba(239,233,222,0.6);
+}
+@keyframes sparkle-float {
+    0%   { transform: translateY(0) translateX(0); opacity: 0; }
+    10%  { opacity: 0.8; }
+    50%  { transform: translateY(-50vh) translateX(10px); opacity: 0.5; }
+    90%  { opacity: 0.2; }
+    100% { transform: translateY(-100vh) translateX(-10px); opacity: 0; }
+}
+
+
+@font-face { font-family: 'ArmAllegroU'; src: url('/static/font/ArmAllegroU.ttf'); }
+    @font-face { font-family: 'SHK-Dzeragir'; src: url('/static/font/SHK_Dzeragir.otf'); }
+
+.font-pinyon {
+  font-family: 'Pinyon Script', cursive;
+}
+
+/* Մուգլուծ (blur) տեքստի բացում՝ հատուկ բաժինների համար */
+.blur-line .char { filter: blur(8px); }
+.reveal .blur-line .char { filter: blur(0); }
+
+/* Ինքնուրույն «նկարվող» decorative գիծ */
+.flourish-svg path {
+    stroke-dasharray: 220;
+    stroke-dashoffset: 220;
+    opacity: 0.85;
+    transition: stroke-dashoffset 1.8s ease;
+}
+.flourish-svg circle {
+    opacity: 0;
+    transform-origin: center;
+    transform: scale(0);
+    transition: opacity .6s ease 1.5s, transform .6s ease 1.5s;
+}
+.flourish-wrap.aos-animate .flourish-svg path { stroke-dashoffset: 0; }
+.flourish-wrap.aos-animate .flourish-svg circle { opacity: 1; transform: scale(1); }
+
+/* Flip-պոլարոիդ */
+.polaroid-flip-wrap {
+    perspective: 1200px;
+    cursor: pointer;
+}
+.polaroid-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 1s cubic-bezier(.4,.2,.2,1);
+    transform-style: preserve-3d;
+}
+.polaroid-flip-wrap.flipped .polaroid-flip-inner {
+    transform: rotateY(180deg);
+}
+.polaroid-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+.polaroid-back {
+    transform: rotateY(180deg);
+    background: #EFE9DE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.5rem;
+}
+.polaroid-hint {
+    animation: soft-pulse 3s ease-in-out infinite;
+}
+
+/* Օրացույցի tooltip-խաղ */
+.day-tooltip {
+    position: fixed;
+    transform: translate(-50%, -100%) scale(0.7);
+    background: #EFE9DE;
+    color: #000;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 200;
+    transition: all .35s cubic-bezier(.34,1.56,.64,1);
+    box-shadow: 0 4px 14px rgba(0,0,0,.3);
+}
+.day-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 6px 6px 0 6px;
+    border-style: solid;
+    border-color: #EFE9DE transparent transparent transparent;
+}
+.day-tooltip.show { opacity: 1; transform: translate(-50%, -118%) scale(1); }
+.day-num { cursor: pointer; transition: transform .2s ease; }
+.day-num:active { transform: scale(0.85); }
+.day-locked { animation: day-pulse 2.2s ease-in-out infinite; }
+@keyframes day-pulse {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.1); }
+}
+
+/* Օրվա ծրագրի timeline */
+#timeline-fill { transition: height 1.4s ease; }
+.time-value { display: inline-block; min-width: 3.2em; }
+
+/* ============================================================
+   INTRO ՎԻԴԵՈ
+   --intro-max-width: վիդեոյի առավելագույն լայնությունը համակարգչի վրա
+============================================================ */
+:root { --intro-max-width: 600px; }
+
+body.open {
+    overflow-y: auto;
+    height: auto;
+}
+
+#intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    opacity: 1;
+    transition: opacity 0.9s ease;
+}
+#intro-overlay.fade-out { opacity: 0; pointer-events: none; }
+
+#intro-video {
+    display: block;
+    width: 100%;
+    max-width: var(--intro-max-width);
+    height: 100vh;
+    height: 100dvh;
+    object-fit: cover;
+    background: #000;
+}
+
+/* Սպիտակ շերտ՝ վիդեոյի վերջում սահուն սպիտակելու համար */
+#intro-white {
+    position: absolute;
+    inset: 0;
+    background: #fff;
+    opacity: 0;
+    transition: opacity 0.9s ease-in-out;
+    pointer-events: none;
+    z-index: 2;
+}
+#intro-white.show { opacity: 1; }
+
+/* Հիմնական բովանդակության երևալը */
+.main-content {
+    position: relative;
+    width: 100%;
+    z-index: 5;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.9s ease, visibility 0s linear 0.9s;
+}
+body.open .main-content {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.9s ease, visibility 0s;
+}
+/* Մինչև նախաբացի ավարտը էջը չի սքրոլվում */
+body:not(.open) { overflow: hidden; height: 100vh; }
     </style>
 </head>
+<body class="antialiased overflow-x-hidden">
 
-<body onclick="openEnvelope()" class="m-0 p-0">
+    <!-- ─── ՎԻԴԵՈ ՆԱԽԱԲԱՑ ─── -->
+    <!-- Սեղմիր էկրանին՝ վիդեոն կմիանա, ավարտվելուն պես կսպիտակի ու հրավիրատոմսը կբացվի -->
+    <div id="intro-overlay">
+        <video id="intro-video"
+               playsinline
+               webkit-playsinline
+               preload="auto"
+               poster="/static/video/love-invitation2.jpg">
+            <source src="/static/video/love-invitation2.mp4" type="video/mp4">
+        </video>
+        <!-- Սպիտակ շերտ՝ վիդեոյի վերջում սահուն սպիտակելու համար -->
+        <div id="intro-white"></div>
+    </div>
 
-    <!-- ─── MUSIC BUTTON ─── -->
-    <button id="musicBtn"
-        onclick="toggleMusic(event)"
-        class="fixed top-[30px] right-[20px] z-[9999] hidden w-11 h-11 items-center justify-center
-               rounded-full bg-[#800020]/80 border border-white/70 backdrop-blur-md
-               shadow-lg transition-all duration-500 hover:scale-110 active:scale-95">
-        <div id="play-icon"  class="ml-1 w-0 h-0 border-y-[6px] border-y-transparent border-l-[10px] border-l-white"></div>
-        <div id="pause-icon" class="hidden gap-1 items-center">
-            <div class="w-[3px] h-3 bg-white"></div>
-            <div class="w-[3px] h-3 bg-white"></div>
+    <!-- ─── ՀԻՄՆԱԿԱՆ ԲՈՎԱՆԴԱԿՈՒԹՅՈՒՆ ─── -->
+    <div class="main-content">
+
+    <div id="scrollProgress"></div>
+    <div id="particles"></div>
+
+    <div class="fixed top-6 left-0 right-0 z-50 max-w-[600px] mx-auto pointer-events-none px-6">
+        <button id="musicBtn" onclick="toggleMusic(event)"
+                class="pointer-events-auto float-right relative w-12 h-12 flex items-center justify-center rounded-full bg-black/20 border border-white/20 backdrop-blur-md transition-all duration-500 hover:bg-white/20 active:scale-95 shadow-xl">
+            <div id="musicRing" class="absolute inset-0 rounded-full border-t-2 border-white opacity-0 transition-opacity duration-300"></div>
+            <i id="musicIcon" class="fas fa-play text-white text-sm ml-0.5 transition-all duration-300"></i>
+        </button>
+    </div>
+
+    <div id="main-bg" class="fixed inset-0 z-[-1] bg-[#EFE9DE] flex justify-center">
+        <div class="w-full h-full md:max-w-[600px] overflow-hidden relative">
+            <div id="bg-layer-1" class="bg-layer absolute inset-0 w-full h-full bg-cover bg-top"
+                 style="background-image: url('https://i.pinimg.com/1200x/aa/26/61/aa2661bfea290c1b22ef16cc0ead4c96.jpg'); opacity: 1;"></div>
+            <div id="bg-layer-2" class="bg-layer absolute inset-0 w-full h-full bg-cover bg-top"
+                 style="background-image: url('https://i.pinimg.com/1200x/aa/26/61/aa2661bfea290c1b22ef16cc0ead4c96.jpg'); opacity: 0;"></div>
+            <div class="absolute inset-0 bg-black/40"></div>
         </div>
-    </button>
+    </div>
 
-    <audio id="bgMusic" loop>
+   <section data-bg-index="0" class="relative w-full max-w-[600px] mx-auto overflow-hidden" style="font-family: 'ArmAllegroU', sans-serif; height: 100vh; height: 100dvh;">
+
+    <div class="relative w-full h-full px-6 pt-[8vh] pb-[12vh] flex flex-col items-center justify-between">
+
+        <!-- 1. Save The Date -->
+        <div class="w-full text-center z-10"
+             data-aos="fade-down" data-aos-duration="1200">
+            <p class="tracking-[0.6em] text-white pl-[0.6em] text-[20px] md:text-[30px]" style="font-family: 'SHK-Dzeragir';">
+                Save The Date
+            </p>
+        </div>
+
+        <!-- 2. Անուններ -->
+        <div class="w-full max-w-[320px] md:max-w-[380px] flex flex-col items-center justify-center drop-shadow-md select-none text-[#EFE9DE] font-pinyon z-10">
+
+            <div class="w-full text-center" data-aos="fade-down" data-aos-duration="1400" data-aos-delay="200">
+                <h1 class="text-6xl md:text-8xl font-normal tracking-wide animate-name">Aram</h1>
+            </div>
+
+            <div class="relative my-0 flex items-center justify-center" data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
+                <span class="opacity-60 text-6xl md:text-8xl text-[#EFE9DE] leading-none select-none" style="font-family: 'SHK-Dzeragir', sans-serif;">&</span>
+            </div>
+
+            <div class="w-full text-center" data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                <h1 class="text-6xl md:text-8xl font-normal tracking-wide animate-name">Mari</h1>
+            </div>
+        </div>
+
+        <!-- 3. Click / Ամսաթիվ -->
+        <div class="w-full text-center text-[#EFE9DE] drop-shadow-sm z-10 min-h-[64px] flex items-center justify-center"
+             data-aos="fade-up" data-aos-duration="1200" data-aos-delay="900">
+
+            <button id="dateRevealBtn" onclick="revealDate()"
+                    class="relative inline-flex items-center justify-center px-9 py-3 rounded-full text-[#EFE9DE] border border-[#EFE9DE]/40 hover:bg-[#EFE9DE] hover:text-black active:scale-90 transition-all duration-500">
+                <span class="absolute inset-0 rounded-full border border-[#EFE9DE]/40 animate-ping pointer-events-none"></span>
+                <span class="relative text-3xl leading-none" style="font-family: 'SHK-Dzeragir';">Click</span>
+            </button>
+
+            <p id="weddingDateText"
+               class="text-3xl md:text-xl font-light tracking-[0.4em] pl-[0.4em] whitespace-nowrap opacity-0"
+               style="display:none;">01 . 02 . 2027</p>
+        </div>
+
+    </div>
+
+    <!-- Սլաք դեպի ներքև -->
+    <div class="absolute bottom-[30px] md:bottom-[20px] left-1/2 -translate-x-1/2 animate-bounce opacity-50 z-20 pointer-events-none">
+        <svg class="w-5 h-5 text-[#EFE9DE]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+    </div>
+
+    <!-- Երաժշտություն -->
+    <audio id="bgMusic" loop preload="auto">
         <source src="music.mp3" type="audio/mpeg">
     </audio>
 
-    <!-- ─── ENVELOPE ─── -->
-    <div id="envelope-container">
-        <div>
-            <img id="env-front"
-                 src="111.png.webp"
-                 class="pointer-events-auto"
-                 style="filter: brightness(0) saturate(100%) invert(96%) sepia(3%) saturate(375%) hue-rotate(352deg) brightness(97%) contrast(85%) drop-shadow(0 0 12px rgba(0,0,0,0.7))">
-
-            <img id="env-back"
-                 src="112.png.webp"
-                 class="pointer-events-auto"
-                 style="filter: brightness(0) saturate(100%) invert(96%) sepia(3%) saturate(375%) hue-rotate(352deg) brightness(97%) contrast(85%) drop-shadow(0 0 12px rgba(0,0,0,0.7))">
-
-            <img id="env-seal"
-                 src="klor.png"
-                 class="pointer-events-auto"
-                 style="filter: drop-shadow(0 0 20px rgba(0,0,0,0.6))">
-        </div>
-    </div>
-
-    <!-- ─── MAIN CONTENT ─── -->
-    <div class="main-content">
-
-        <!-- Fixed BG -->
-        <div id="main-bg" class="fixed inset-0 z-[-1] bg-cover bg-center"
-             style="background-image: url('https://i.pinimg.com/736x/d6/75/63/d6756371757f1b22cf84a2006bbf703f.jpg');">
-            <div class="absolute inset-0 bg-black/5 "></div>
-        </div>
-
-        <!-- HERO -->
-        <section class="relative h-screen w-full flex justify-center">
-
-    <div class="relative z-10 text-center px-6 flex flex-col items-center w-full text-white">
-
-        <div class="flex items-center justify-center space-x-4 opacity-10 tracking-[0.4em] uppercase text-sm md:text-base mt-[185px]"
-             data-aos="fade-down" data-aos-duration="1000">
-            <div class="h-px w-6 bg-white/50"></div>
-            <p class="font-extralight" style="font-family: 'SHK-Dzeragir';">Save The Date</p>
-            <div class="h-px w-6 bg-white/50"></div>
-        </div>
-        <div class="flex flex-col space-y-2 md:space-y-4 mt-[30px]"
-             data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="200">
-            <h1 class="cursive text-5xl md:text-8xl tracking-tight leading-tight" style="font-family: 'SHK-Dzeragir';">
-                Ալբերտ
-                <span class="text-4xl md:text-6xl font-light block md:inline my-2 md:my-0 md:mx-2"
-                      style="font-family: 'SHK-Dzeragir';">&</span>
-                Էսթեր
-            </h1>
-        </div>
-
-        <div class="flex items-center justify-center space-x-4 opacity-85 mt-[10px]"
-             data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
-            <p class="text-xl md:text-3xl font-extralight tracking-[0.4em]" style="font-family: 'SHK-Dzeragir';" >26 . 10 . 2026</p>
-        </div>
-
-    </div>
 </section>
-        <!-- INVITATION CARD -->
-        <section class="py-12 px-4 flex justify-center items-center overflow-hidden bg-transparent">
-    <div class="relative w-full max-w-[360px] p-4" data-aos="zoom-in" data-aos-duration="1200">
 
-        <div class="absolute inset-0 z-0 rotate-[5deg] scale-[0.95] overflow-hidden">
-            <img src="https://i.pinimg.com/1200x/82/a8/d9/82a8d91ed49ac60b9215fb7df7a47fcb.jpg"
-                 class="w-full h-full object-cover blur-2xl scale-125">
-        </div>
+    <div class="relative z-10 max-w-[600px] mx-auto w-full">
+        <section id="parallel-trigger" data-bg-index="1" class="py-32 px-6 text-center bg-transparent ">
+            <div class="max-w-3xl mx-auto space-y-8">
 
-        <div class="relative w-full aspect-[3/4] overflow-hidden shadow-xl rotate-[-1deg] z-10">
-            <img src="https://i.pinimg.com/1200x/ab/8a/93/ab8a93f1fea7db4ff1870a702c3761a1.jpg"
-                 alt="Wedding Couple"
-                 class="absolute inset-0 w-full h-full object-cover block">
-        </div>
+                <p class="blur-line cursive text-2xl md:text-4xl italic text-[#EFE9DE]/95 drop-shadow-md" data-line>
+                    Երկու ճանապարհ միացան մեկ սրտում...
+                </p>
 
-    </div>
-</section>
-        <!-- INVITE TEXT -->
-         <section class="flex flex-col items-center justify-center py-16 px-6 text-center bg-transparent overflow-hidden">
+                <!-- Այստեղ ավելացրու քո իկոնը՝ փոխարինելով src-ը քո լինկով -->
+                <div id="icon-placeholder" class="flex justify-center" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+                    <img src="https://cdn-icons-png.flaticon.com/128/11227/11227232.png" alt="icon" class="w-10 h-10 object-contain opacity-70 invert brightness-200">
+                </div>
 
-            <div class="mb-10"
-                 data-aos="fade-up"
-                 data-aos-duration="1000">
-                <h2 class="cursive text-4xl md:text-6xl text-white leading-tight" style="font-family: 'SHK-Dzeragir';">
-                    Բարեկամներ <br> և ընկերներ
-                </h2>
-            </div>
-
-            <div class="max-w-2xl space-y-6 text-white font-light tracking-wide leading-relaxed" style="font-family: 'SHK-Dzeragir';">
-                <p class="cursive text-xl md:text-3xl"
-                   data-aos="fade-up"
-                   data-aos-delay="400"
-                   data-aos-duration="1000">
-                    Սերը սկիզբ է, որը չունի վերջ։ Սիրով հրավիրում ենք ձեզ ներկա գտնվելու մեր հարսանյաց արարողությանը և կիսելու մեզ հետ մեր կյանքի ամենակարևոր ու սպասված օրը։
+                <p class="blur-line cursive text-2xl md:text-3xl leading-relaxed text-[#EFE9DE] drop-shadow-lg" data-line>
+                    Սիրով հրավիրում ենք Ձեզ՝ վկա դառնալու մեր սիրո ամենագեղեցիկ պահին։
                 </p>
             </div>
-
-            <div class="mt-12 w-16 h-px bg-white/30"
-                 data-aos="zoom-in"
-                 data-aos-delay="800">
-            </div>
-
         </section>
 
-        <!-- CALENDAR -->
-        <section class="flex flex-col items-center justify-center py-12 px-4 bg-transparent text-white overflow-hidden">
 
-    <!-- Վերևի բաժանարար սրտիկը -->
-    <div class="mb-8 flex justify-center" data-aos="fade-down" data-aos-duration="1500">
-        <img src="https://cdn-icons-png.flaticon.com/512/15818/15818582.png"
-             alt="Heart Divider"
-             class="w-[100px] h-auto object-contain brightness-0 invert opacity-90 transition-all duration-500 hover:scale-105">
-    </div>
+<section data-bg-index="2" class="py-16 px-4 flex justify-center items-center overflow-hidden bg-transparent">
+    <div class="relative w-full max-w-[280px]" data-aos="zoom-in" data-aos-duration="1400">
 
-    <!-- Ամսվա անվանումը -->
-    <div class="text-center mb-10" data-aos="fade-up" data-aos-duration="1000">
-        <h2 class="cursive text-5xl md:text-6xl mb-2" style="font-family: 'SHK-Dzeragir';">Հոկտեմբեր 2026</h2>
-    </div>
-
-    <!-- Օրացույցի ցանցը -->
-    <div class="w-full max-w-md font-serif" data-aos="zoom-in" data-aos-duration="1200">
-        <!-- Շաբաթվա օրերը -->
-        <div class="grid grid-cols-7 gap-4 mb-8 text-sm italic opacity-60">
-            <div class="text-center">Կիր</div>
-            <div class="text-center">Երկ</div>
-            <div class="text-center">Երք</div>
-            <div class="text-center">Չոր</div>
-            <div class="text-center">Հնգ</div>
-            <div class="text-center">Ուրբ</div>
-            <div class="text-center">Շբթ</div>
+        <!-- Շրջանակի ետևի նուրբ լուսավոր շող -->
+        <div class="absolute -inset-5 rounded-[60px] overflow-hidden opacity-60 pointer-events-none">
+            <img src="https://i.pinimg.com/1200x/82/a8/d9/82a8d91ed49ac60b9215fb7df7a47fcb.jpg"
+                 alt="" class="w-full h-full object-cover blur-3xl scale-125">
         </div>
 
-        <!-- Ամսվա օրերը (2026թ. Հոկտեմբերի 1-ը Հինգշաբթի է) -->
-        <div class="grid grid-cols-7 gap-y-8 text-center items-center">
-            <!-- Դատարկ տեղեր մինչև հինգշաբթի -->
-            <div></div> <div></div> <div></div> <div></div>
-            <div class="text-2xl font-light">1</div>
-            <div class="text-2xl font-light">2</div>
-            <div class="text-2xl font-light">3</div>
+        <div class="relative w-full aspect-[3/4] z-10 rounded-[44px] overflow-hidden border border-[#EFE9DE]/30 drop-shadow-[0_25px_50px_rgba(0,0,0,0.5)]">
 
-            <div class="text-2xl font-light">4</div>
-            <div class="text-2xl font-light">5</div>
-            <div class="text-2xl font-light">6</div>
-            <div class="text-2xl font-light">7</div>
-            <div class="text-2xl font-light">8</div>
-            <div class="text-2xl font-light">9</div>
-            <div class="text-2xl font-light">10</div>
+            <!-- Մշուշոտ շրջանակի ֆոն -->
+            <img src="https://i.pinimg.com/1200x/82/a8/d9/82a8d91ed49ac60b9215fb7df7a47fcb.jpg"
+                 alt="" class="absolute inset-0 w-full h-full object-cover blur-2xl scale-150">
+            <div class="absolute inset-0 bg-[#EFE9DE]/20"></div>
 
-            <div class="text-2xl font-light">11</div>
-            <div class="text-2xl font-light">12</div>
-            <div class="text-2xl font-light">13</div>
-            <div class="text-2xl font-light">14</div>
-            <div class="text-2xl font-light">15</div>
-            <div class="text-2xl font-light">16</div>
-            <div class="text-2xl font-light">17</div>
-
-            <div class="text-2xl font-light">18</div>
-            <div class="text-2xl font-light">19</div>
-            <div class="text-2xl font-light">20</div>
-            <div class="text-2xl font-light">21</div>
-            <div class="text-2xl font-light">22</div>
-            <div class="text-2xl font-light">23</div>
-            <div class="text-2xl font-light">24</div>
-
-            <div class="text-2xl font-light">25</div>
-
-            <!-- Հատուկ նշված օրը՝ Հոկտեմբերի 26 (Երկուշաբթի) -->
-            <div class="relative flex items-center justify-center">
-                <svg class="absolute w-16 h-16 text-white opacity-80 animate-pulse"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="0.5"
-                     stroke-linecap="round"
-                     stroke-linejoin="round">
-                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                </svg>
-                <span class="text-3xl font-serif font-light relative z-10 text-white tracking-tighter">26</span>
-            </div>
-
-            <div class="text-2xl font-light">27</div>
-            <div class="text-2xl font-light">28</div>
-            <div class="text-2xl font-light">29</div>
-            <div class="text-2xl font-light">30</div>
-            <div class="text-2xl font-light">31</div>
-        </div>
-    </div>
-
-    <!-- Ներքևի ամուսնական մատանիների պատկերը -->
-    <div class="mt-12 flex justify-center" data-aos="fade-up" data-aos-delay="800">
-        <img src="https://cdn-icons-png.flaticon.com/128/7433/7433186.png"
-             alt="Wedding Rings"
-             class="w-20 h-auto object-contain brightness-0 invert contrast-200 saturate-0 opacity-100">
-    </div>
-
-</section>
-
-        <!-- PROGRAM / TIMELINE -->
-        <section id="scroll-path-section" class="px-6 py-20 flex flex-col items-center overflow-visible" style="min-height: 1600px;">
-    <div class="text-center mb-10 reveal z-30">
-        <h2 class="text-2xl md:text-3xl text-white uppercase tracking-[0.2em] mb-4 " style="font-family: 'SHK-Dzeragir';">Օրվա ծրագիրը</h2>
-        <div class="w-16 h-[2px] bg-white/20 mx-auto"></div>
-    </div>
-
-    <div class="w-full max-w-[400px] relative" style="height: 1450px;">
-
-        <div class="relative z-10 w-full flex justify-center">
-                    <img src="map_icon.png" class="w-[360px] opacity-60" alt="Map">
-                </div>
-
-        <svg class="absolute top-0 left-0 w-full h-full overflow-visible z-0" viewBox="0 0 400 1450" fill="none" preserveAspectRatio="none">
-            <path id="wedding-path" d="M 235 105 C 200 250, 340 300, 340 480 S 60 650, 60 850 S 340 1050, 340 1200 S 200 1350, 200 1450" stroke="white" stroke-width="2" stroke-dasharray="8 8" stroke-linecap="round" opacity="0.8"/>
-        </svg>
-
-        <div id="moving-container" class="absolute z-40 pointer-events-none" style="top: 0; left: 0; width: 100%; height: 100%;">
-            <div class="relative w-full h-full">
-                <img id="king-piece" src="https://cdn-icons-png.flaticon.com/128/3522/3522646.png"
-                     class="absolute transition-all duration-75"
-                     style="width: 40px; height: 40px; object-fit: contain; filter: brightness(0) invert(1) drop-shadow(0 2px 4px rgba(0,0,0,0.4));">
-
-                <img id="queen-piece" src="https://cdn-icons-png.flaticon.com/128/1626/1626844.png"
-                     class="absolute transition-all duration-75"
-                     style="width: 36px; height: 36px; object-fit: contain; filter: brightness(0) invert(1) drop-shadow(0 2px 4px rgba(0,0,0,0.4));">
-            </div>
-        </div>
-
-        <div class="absolute z-30 flex flex-col items-center text-center" style="top: 25%; left: -30px; width: 200px;">
-            <div class="w-24 h-24 rounded-full border-2 border-white/30 mb-3 bg-[#fcfaf7] overflow-hidden shadow-sm flex items-center justify-center">
-                <img src="https://i.pinimg.com/1200x/fa/10/d3/fa10d30c9bedd64505439c4cd68a1f09.jpg" class="w-full h-full object-cover">
-            </div>
-            <span class="font-serif-elegant italic text-white text-2xl font-semibold" style="font-family: 'SHK-Dzeragir';">Հարսի տուն</span>
-            <span class="text-white text-lg mt-1">12:00</span>
-            <span class="text-white text-xs max-w-[180px] mt-1 mb-3">Բաղրամյան 31</span>
-            <a href="https://yandex.com/maps/-/CTQje4Mw" target="_blank" class="px-6 py-2 border border-white text-white text-sm rounded-full shadow-sm hover:bg-white hover:text-black transition-colors">Ինչպես հասնել</a>
-        </div>
-
-        <div class="absolute z-30 flex flex-col items-center text-center" style="top: 50%; right: -15px; width: 200px;">
-            <div class="w-24 h-24 rounded-full border-2 border-white/30 mb-3 bg-[#fcfaf7] overflow-hidden shadow-sm flex items-center justify-center">
-                <img src="https://i.pinimg.com/736x/50/48/2f/50482f8374057b32a1c727d601ae180d.jpg" class="w-full h-full object-cover">
-            </div>
-            <span class="font-serif-elegant italic text-white text-2xl font-semibold" style="font-family: 'SHK-Dzeragir';">Եկեղեցի</span>
-            <span class="text-white text-lg mt-1">14:30</span>
-            <span class="text-white text-xs max-w-[180px] mt-1 mb-3">Սուրբ Աննա եկեղեցի</span>
-            <a href="https://yandex.com/maps/-/CTQjiFmq " target="_blank" class="px-6 py-2 border border-white text-white text-sm rounded-full shadow-sm hover:bg-white hover:text-black transition-colors">Ինչպես հասնել</a>
-        </div>
-
-        <div class="absolute z-30 flex flex-col items-center text-center" style="top: 75%; left: -30px; width: 200px;">
-            <div class="w-24 h-24 rounded-full border-2 border-white/30 mb-3 bg-[#fcfaf7] overflow-hidden shadow-sm flex items-center justify-center">
-                <img src="https://avatars.mds.yandex.net/get-altay/6065996/2a00000181718305ae9ce67a7f7612a8f40f/L_height" class="w-full h-full object-cover">
-            </div>
-            <span class="font-serif-elegant italic text-white text-2xl font-semibold" style="font-family: 'SHK-Dzeragir';">Խնջույք</span>
-            <span class="text-white text-lg mt-1">17:00</span>
-            <span class="text-white text-xs max-w-[180px] mt-1 mb-3">Palladium Wedding Hall</span>
-            <a href="https://yandex.com/maps/-/CTQjqC9h" target="_blank" class="px-6 py-2 border border-white text-white text-sm rounded-full shadow-sm hover:bg-white hover:text-black transition-colors">Ինչպես հասնել</a>
-        </div>
-    </div>
-</section>
-
-        <!-- SAVE THE DATE PHOTOS -->
-       <section class="relative w-full py-16 px-4 bg-transparent overflow-hidden">
-    <div class="max-w-screen-md mx-auto flex flex-col relative">
-
-        <div class="w-full flex justify-start mb-[-60px] md:mb-[-100px] z-10" data-aos="fade-right">
-            <div class="relative w-[65%] md:w-[55%] bg-[#EFE9DE]/10 backdrop-blur-md p-2 md:p-3 pb-8 md:pb-12 shadow-xl border border-[#EFE9DE]/20 transform -rotate-2 rounded-2xl">
-                <div class="w-full aspect-[4/5] overflow-hidden rounded-xl">
-                    <img src="https://i.pinimg.com/control1/1200x/bb/43/69/bb4369a6102bf48c7e5748f03193b419.jpg" class="w-full h-full object-cover" alt="Photo 1">
-                </div>
-            </div>
-        </div>
-
-        <div class="w-full flex items-center justify-between z-20 relative">
-            <div class="w-[35%] md:w-[40%] pl-2" data-aos="fade-up">
-                <h2 class="cursive text-4xl md:text-7xl text-[#EFE9DE] leading-tight tracking-wide">
-                    Save <br>
-                    <span class="italic ml-4">The</span> <br>
-                    <span class="text-5xl md:text-8xl -mt-2 block">Date</span>
-                </h2>
-            </div>
-
-            <div class="relative w-[65%] md:w-[55%] bg-[#EFE9DE]/10 backdrop-blur-md p-2 md:p-3 pb-8 md:pb-12 shadow-2xl border border-[#EFE9DE]/20 transform rotate-3 rounded-2xl" data-aos="fade-left">
-                <div class="w-full aspect-[4/5] overflow-hidden rounded-xl">
-                    <img src="https://i.pinimg.com/736x/0b/8d/c8/0b8dc84059b852aea2eb2a9bc4294c1b.jpg" class="w-full h-full object-cover" alt="Photo 2">
-                </div>
-            </div>
-        </div>
-
-        <div class="w-full flex justify-start mt-[-50px] md:mt-[-90px] z-30" data-aos="fade-up-right">
-            <div class="relative w-[60%] md:w-[50%] ml-[15%] bg-[#EFE9DE]/10 backdrop-blur-md p-2 md:p-3 pb-8 md:pb-12 shadow-xl border border-[#EFE9DE]/20 transform -rotate-1 rounded-2xl">
-                <div class="w-full aspect-[4/5] overflow-hidden rounded-xl">
-                    <img src="https://i.pinimg.com/736x/3f/ae/2a/3fae2a80c1cf8a28c715b93c1b5d4d5a.jpg" class="w-full h-full object-cover" alt="Photo 3">
-                </div>
+            <!-- Հիմնական նկար՝ կոր ծայրերով -->
+            <div class="absolute inset-3 rounded-[34px] overflow-hidden border border-[#EFE9DE]/40 shadow-xl">
+                <img src="https://i.pinimg.com/1200x/a0/06/f2/a006f2f19a7c733ab89088ec32e308f2.jpg"
+                     alt="Aram & Mari"
+                     class="w-full h-full object-cover block">
             </div>
         </div>
 
@@ -543,292 +450,533 @@
 </section>
 
 
-        <!-- RSVP PROMPT -->
-        <section class="py-24 px-8 text-center relative z-10 overflow-hidden">
-            <div class="max-w-xl mx-auto space-y-12">
-                <div class="mb-8 flex justify-center" data-aos="fade-down" data-aos-duration="1500">
-                    <img src="https://cdn-icons-png.flaticon.com/512/15818/15818582.png"
-                         alt="Heart"
-                         class="w-[100px] h-auto object-contain brightness-0 invert opacity-90 hover:scale-105 transition-all duration-500">
-                </div>
-                    <p class="cursive text-2xl md:text-3xl leading-relaxed text-white drop-shadow-lg" style="font-family: 'SHK-Dzeragir';"
-                       data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
-                        Խնդրում ենք հաստատել Ձեր ներկայությունը մինչև<br>օգոստոսի 10-ը:
-                    </p>
-            </div>
-        </section>
 
-        <!-- COUNTDOWN -->
-    <section class="py-20 bg-transparent flex justify-center items-center relative z-10">
-    <div class="max-w-4xl mx-auto text-center px-4">
 
-        <div class="mb-10" data-aos="fade-down" data-aos-delay="100">
-            <p class="cursive text-3xl md:text-4xl text-white/90 tracking-widest italic">Մնաց...</p>
-            <div class="w-16 h-[0.5px] bg-gradient-to-r from-transparent via-white/30 to-transparent mx-auto mt-4"></div>
+        <section data-bg-index="3" class="py-24 text-center bg-transparent text-[#EFE9DE]">
+    <h2 class="cursive text-4xl mb-12 text-[#EFE9DE]" data-aos="fade-down">Փետրվար</h2>
+
+    <div class="grid grid-cols-5 gap-y-4 max-w-xs mx-auto" data-aos="flip-up">
+
+        <div class="text-[11px] uppercase tracking-[0.2em] font-medium text-[#EFE9DE]">Շբթ</div>
+        <div class="text-[11px] uppercase tracking-[0.2em] font-medium text-[#EFE9DE]">Կիր</div>
+        <div class="text-[11px] uppercase tracking-[0.2em] font-bold text-[#EFE9DE]">Երկ</div>
+        <div class="text-[11px] uppercase tracking-[0.2em] font-medium text-[#EFE9DE]">Երք</div>
+        <div class="text-[11px] uppercase tracking-[0.2em] font-medium text-[#EFE9DE]">Չրք</div>
+
+        <span class="day-num day-locked inline-flex items-center justify-center w-9 h-9 mx-auto rounded-full border border-dashed border-[#EFE9DE]/30 text-lg font-light italic text-[#EFE9DE]" onclick="revealDay(this, '30', 'Սովորական օր 🙂', false)"><span class="day-value">?</span></span>
+        <span class="day-num day-locked inline-flex items-center justify-center w-9 h-9 mx-auto rounded-full border border-dashed border-[#EFE9DE]/30 text-lg font-light italic text-[#EFE9DE]" onclick="revealDay(this, '31', 'Սովորական օր 🙂', false)"><span class="day-value">?</span></span>
+
+        <div class="day-num day-locked relative flex items-center justify-center" onclick="revealDay(this, '1', 'Մեր մեծ օրը 💍', true)">
+            <svg class="absolute w-14 h-14 text-white fill-none stroke-[0.3] animate-[pulse_3s_ease-in-out_infinite]"
+                 viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span class="day-value relative z-10 text-2xl font-extralight text-white">?</span>
         </div>
 
-        <div class="flex justify-center items-baseline space-x-4 md:space-x-10 text-white" data-aos="fade-up" data-aos-delay="200">
+        <span class="day-num day-locked inline-flex items-center justify-center w-9 h-9 mx-auto rounded-full border border-dashed border-[#EFE9DE]/30 text-lg font-light italic text-[#EFE9DE]" onclick="revealDay(this, '2', 'Սովորական օր 🙂', false)"><span class="day-value">?</span></span>
+        <span class="day-num day-locked inline-flex items-center justify-center w-9 h-9 mx-auto rounded-full border border-dashed border-[#EFE9DE]/30 text-lg font-light italic text-[#EFE9DE]" onclick="revealDay(this, '3', 'Սովորական օր 🙂', false)"><span class="day-value">?</span></span>
+    </div>
 
-            <div class="flex flex-col items-center">
-                <span id="days" class="text-4xl md:text-5xl">00</span>
-                <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Օր</span>
+    <p class="mt-8 text-[9px] uppercase tracking-[0.35em] text-[#EFE9DE]/70 font-light" data-aos="fade-up" data-aos-delay="300">Սեղմիր օրերին՝ բացելու համար</p>
+
+</section>
+
+    <section data-bg-index="4" class="py-24 bg-transparent text-center px-6 text-[#EFE9DE] relative z-10 overflow-hidden">
+
+    <div class="mb-20" data-aos="fade-down">
+        <h2 class="cursive text-4xl tracking-wide">Օրվա Ծրագիր</h2>
+        <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-[#EFE9DE]/50 to-transparent mx-auto mt-4"></div>
+    </div>
+
+    <div class="max-w-2xl mx-auto space-y-16 relative">
+
+        <!-- Կենտրոնական նուրբ գիծ, որ աստիճանաբար «աճում» է -->
+        <div class="absolute left-1/2 top-0 bottom-0 w-[0.5px] bg-[#EFE9DE]/10 -translate-x-1/2 z-0 overflow-hidden">
+            <div id="timeline-fill" class="absolute left-0 top-0 w-full bg-gradient-to-b from-[#EFE9DE]/90 to-[#EFE9DE]/20" style="height:0%;"></div>
+        </div>
+
+        <!-- Իրադարձություն 1 -->
+        <div class="timeline-event relative z-10 flex flex-col items-center gap-6 text-center" data-step="1" data-aos="fade-up" data-aos-delay="200">
+
+            <img src="https://cdn-icons-png.flaticon.com/128/535/535239.png"
+                 alt="Location Icon"
+                 class="w-12 h-12 object-contain invert brightness-200 opacity-90">
+
+            <div class="space-y-2">
+                <p class="cursive text-3xl tracking-[0.2em] text-[#EFE9DE]">Հարսի տուն</p>
+                <p class="text-2xl font-extralight tracking-widest text-[#EFE9DE]/90"><span class="time-value" data-final="12:00">00:00</span></p>
             </div>
 
-            <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
+            <a href="https://maps.app.goo.gl/YhoHshv2McpJ1tjg7"
+               target="_blank"
+               class="inline-block mt-4 px-10 py-3 border border-[#EFE9DE]/20 rounded-full text-[10px] tracking-[0.3em] uppercase hover:bg-[#EFE9DE] hover:text-black transition-all duration-500 z-20">
+               Ինչպես հասնել
+            </a>
 
-            <div class="flex flex-col items-center">
-                <span id="hours" class="text-4xl md:text-5xl">00</span>
-                <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Ժամ</span>
+        </div>
+
+        <!-- Իրադարձություն 2 -->
+        <div class="timeline-event relative z-10 flex flex-col items-center gap-6 py-8 text-center" data-step="2" data-aos="fade-up" data-aos-delay="400">
+
+            <img src="https://cdn-icons-png.flaticon.com/128/7433/7433186.png"
+                 alt="Wedding Rings Icon"
+                 class="w-14 h-14 object-contain invert brightness-200 opacity-90 animate-[pulse_5s_ease-in-out_infinite]">
+
+            <div class="space-y-3">
+                <p class="cursive text-3xl tracking-[0.2em] text-[#EFE9DE]">Պսակադրություն</p>
+                <p class="text-2xl font-extralight tracking-widest text-[#EFE9DE]/90"><span class="time-value" data-final="15:00">00:00</span></p>
+
+                <div class="space-y-1">
+                    <p class="cursive text-xl text-[#EFE9DE]/80">Զորավոր Սուրբ Աստվածածին Եկեղեցի</p>
+                    <p class="text-[10px] text-[#EFE9DE]/50 tracking-[0.2em] uppercase">ք. Երևան, Ղազար Փարպեցի 9</p>
+                </div>
+
+                <a href="https://maps.app.goo.gl/ERybQie8j3Vp3yAu5"
+                   target="_blank"
+                   class="inline-block mt-4 px-10 py-3 border border-[#EFE9DE]/20 rounded-full text-[10px] tracking-[0.3em] uppercase hover:bg-[#EFE9DE] hover:text-black transition-all duration-500 z-20">
+                   Ինչպես հասնել
+                </a>
+            </div>
+        </div>
+
+        <!-- Իրադարձություն 3 -->
+        <div class="timeline-event relative z-10 flex flex-col items-center gap-6 text-center" data-step="3" data-aos="fade-up" data-aos-delay="600">
+
+            <img src="https://cdn-icons-png.flaticon.com/128/16071/16071371.png"
+                 alt="Champagne Glasses Icon"
+                 class="w-14 h-14 object-contain invert brightness-200 opacity-90">
+
+            <div class="space-y-3">
+                <p class="cursive text-3xl tracking-[0.2em] text-[#EFE9DE]">Հանդիսություն</p>
+                <p class="text-2xl font-extralight tracking-widest text-[#EFE9DE]/90"><span class="time-value" data-final="17:30">00:00</span></p>
+
+                <div class="space-y-1">
+                    <p class="cursive text-xl text-[#EFE9DE]/80">Afina Hall by Palladium</p>
+                    <p class="text-[10px] text-[#EFE9DE]/50 tracking-[0.2em] uppercase">գ. Ջրվեժ, Թևոսյան 111/5</p>
+                </div>
             </div>
 
-            <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
-
-            <div class="flex flex-col items-center">
-                <span id="minutes" class="text-4xl md:text-5xl">00</span>
-                <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Րոպե</span>
-            </div>
-
-            <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
-
-            <div class="flex flex-col items-center">
-                <span id="seconds" class="text-4xl md:text-5xl text-white/80">00</span>
-                <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Վայրկյան</span>
-            </div>
-
+            <a href="https://www.google.com/maps/search/?api=1&query=Afina+Hall+by+Palladium"
+               target="_blank"
+               class="inline-block mt-4 px-10 py-3 border border-[#EFE9DE]/20 rounded-full text-[10px] tracking-[0.3em] uppercase hover:bg-[#EFE9DE] hover:text-black transition-all duration-500 z-20">
+               Ինչպես հասնել
+            </a>
         </div>
     </div>
+
 </section>
-        <!-- RSVP FORM -->
-         <section class="py-24 px-4 bg-transparent flex justify-center items-center relative z-10" data-aos="zoom-in">
-            <div id="rsvp-card" class="w-full max-w-[400px] bg-black/40 backdrop-blur-xl rounded-[40px] shadow-2xl border border-white/10 p-8 md:p-10 transition-all duration-700">
 
-                <div id="rsvp-content" class="flex flex-col items-center">
-                    <h3 class="text-3xl font-light text-white text-center mb-2 cursive italic">Հաստատել ներկայությունը</h3>
-                    <p class="text-white/40 text-[10px] mb-10 uppercase tracking-[0.3em] font-sans">Խնդրում ենք լրացնել</p>
+       <section id="rsvp-text-trigger" data-bg-index="1" class="py-24 px-8 text-center bg-transparent relative z-10 overflow-hidden">
+    <div class="max-w-xl mx-auto space-y-12">
 
-                    <form id="rsvp-form" class="w-full space-y-8">
-                        <div class="w-full relative">
-                            <input type="text" id="guest-name" required
-                                   class="w-full border-b border-white/20 py-3 outline-none text-white focus:border-white transition-colors bg-transparent placeholder-white/20 text-lg font-light"
-                                   placeholder="Ձեր Անուն Ազգանունը">
-                        </div>
+        <div class="opacity-30 mb-6" data-aos="zoom-in">
+            <svg class="w-10 h-10 mx-auto text-[#EFE9DE] animate-[pulse_4s_ease-in-out_infinite]" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </div>
 
-                        <div class="w-full text-left">
-                            <label class="text-[9px] text-white/40 font-bold uppercase tracking-[0.2em] block mb-2 ml-1">Հյուրերի քանակը</label>
-                            <input type="number" id="guest-count" min="1" max="10" value="1"
-                                   class="w-full border-b border-white/20 py-2 outline-none text-white focus:border-white transition-colors bg-transparent text-xl font-light">
-                        </div>
+        <p class="cursive text-2xl md:text-3xl leading-relaxed text-[#EFE9DE] drop-shadow-lg" data-line>
+            Խնդրում ենք հաստատել Ձեր ներկայությունը մինչև Հունվարի 25-ը:
+        </p>
 
-                        <div class="w-full">
-                            <label class="text-[9px] text-white/40 font-bold uppercase tracking-[0.2em] block mb-4 text-center">Ում կողմից եք</label>
-                            <div class="grid grid-cols-2 gap-4">
-                                <button type="button" onclick="selectSide('groom')" id="side-groom"
-                                    class="py-3 border border-white/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 bg-white text-black">Փեսայի</button>
-                                <button type="button" onclick="selectSide('bride')" id="side-bride"
-                                        class="py-3 border border-white/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 text-white hover:bg-white/10">Հարսի</button>
-                            </div>
-                        </div>
+        <div class="flex items-center justify-center space-x-4" data-aos="fade-up">
+            <div class="w-16 h-[0.5px] bg-gradient-to-r from-transparent via-[#EFE9DE]/40 to-transparent"></div>
+        </div>
 
-                        <div class="space-y-4 pt-2 text-center">
-                            <p class="text-white/80 text-sm font-light tracking-wide italic cursive">Կկարողանա՞ք ներկա գտնվել</p>
-                            <div class="grid grid-cols-2 gap-4">
-                                <button type="button" onclick="selectStatus('yes')" id="btn-yes"
-                                        class="flex flex-col items-center p-5 rounded-[30px] border border-white/20 transition-all duration-300 bg-white text-black shadow-lg scale-105">
-                                    <span class="text-2xl mb-1">🥂</span>
-                                    <span class="text-[9px] font-bold uppercase tracking-tighter">Այո, կգամ</span>
-                                </button>
-                                <button type="button" onclick="selectStatus('no')" id="btn-no"
-                                        class="flex flex-col items-center p-5 rounded-[30px] border border-white/10 transition-all duration-300 text-white/60 bg-transparent hover:bg-white/5">
-                                    <span class="text-2xl mb-1">🕊️</span>
-                                    <span class="text-[9px] font-bold uppercase tracking-tighter">Ցավոք, ոչ</span>
-                                </button>
-                            </div>
-                        </div>
+        <p class="cursive text-2xl md:text-3xl leading-relaxed text-[#EFE9DE]/90 drop-shadow-md" data-line>
+            Ձեզ հետ բերեք <span class="italic">սեր</span>, ժպիտներ ու անսահման դրական էմոցիաներ:
+        </p>
 
-                        <button type="submit" id="submit-btn"
-                                class="w-full bg-white text-black py-4 rounded-full font-bold uppercase tracking-[0.3em] shadow-2xl active:scale-95 transition-all text-[10px] mt-8 hover:bg-opacity-90">
-                            Ուղարկել հաստատումը
-                        </button>
-                    </form>
+    </div>
+</section>
 
-                    <div id="successWrapper" class="hidden flex flex-col items-center text-center py-12 animate-fadeIn transition-opacity duration-1000">
-                        <span class="text-6xl mb-6">💍</span>
-                        <p class="cursive text-white text-4xl leading-relaxed italic">Շնորհակալություն։<br>Ձեր պատասխանը ընդունված է։</p>
-                        <div class="w-12 h-[1px] bg-white/20 mt-8"></div>
+        <section data-bg-index="3" class="py-20 bg-transparent flex justify-center items-center relative z-10">
+            <div class="max-w-4xl mx-auto text-center px-4">
+
+                <div class="mb-10" data-aos="fade-down" data-aos-delay="100">
+                    <p class="cursive text-3xl md:text-4xl text-white/90 tracking-widest italic">Մնաց...</p>
+                    <div class="w-16 h-[0.5px] bg-gradient-to-r from-transparent via-white/30 to-transparent mx-auto mt-4"></div>
+                </div>
+
+                <div class="flex justify-center items-baseline space-x-4 md:space-x-10 text-white" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex flex-col items-center">
+                        <span id="days" class="text-4xl md:text-5xl font-extralight tracking-tighter">00</span>
+                        <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Օր</span>
+                    </div>
+
+                    <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
+
+                    <div class="flex flex-col items-center">
+                        <span id="hours" class="text-4xl md:text-5xl font-extralight tracking-tighter">00</span>
+                        <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Ժամ</span>
+                    </div>
+
+                    <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
+
+                    <div class="flex flex-col items-center">
+                        <span id="minutes" class="text-4xl md:text-5xl font-extralight tracking-tighter">00</span>
+                        <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Րոպե</span>
+                    </div>
+
+                    <span class="text-2xl md:text-5xl font-extralight opacity-20 mb-8">:</span>
+
+                    <div class="flex flex-col items-center">
+                        <span id="seconds" class="text-4xl md:text-5xl font-extralight tracking-tighter text-white/80">00</span>
+                        <span class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] opacity-40 mt-3 font-light">Վայրկյան</span>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- FOOTER -->
-        <footer class="w-full py-16 px-6 mt-20 flex flex-col items-center justify-center relative z-10 text-center">
-            <div class="flex justify-center space-x-8 mb-10">
-                <a href="https://www.instagram.com/averoinvite.am?gwpx=MWI1Z3JvZW1ka3g0&utm_source=qr" target="_blank"
-                   class="text-white/40 hover:text-white transition-all duration-500 hover:scale-110 transform">
+
+
+        <section data-bg-index="2" class="py-24 px-4 bg-transparent flex justify-center items-center relative z-10" data-aos="zoom-in">
+    <div id="rsvp-card" class="w-full max-w-[400px] bg-[#EFE9DE]/10 backdrop-blur-xl rounded-[40px] shadow-2xl border border-[#EFE9DE]/10 p-8 md:p-10 transition-all duration-700">
+
+        <div id="rsvp-content" class="flex flex-col items-center">
+            <h3 class="text-3xl font-light text-[#EFE9DE] text-center mb-2 cursive italic">Հաստատել ներկայությունը</h3>
+            <p class="text-[#EFE9DE]/40 text-[10px] mb-10 uppercase tracking-[0.3em] font-sans">Խնդրում ենք լրացնել</p>
+
+            <form id="rsvp-form" class="w-full space-y-8">
+                <!-- Անուն Ազգանուն -->
+                <div class="w-full relative">
+                    <input type="text" id="guest-name" required
+                           class="w-full border-b border-[#EFE9DE]/20 py-3 outline-none text-[#EFE9DE] focus:border-[#EFE9DE] transition-colors bg-transparent placeholder-[#EFE9DE]/20 text-lg font-light"
+                           placeholder="Ձեր Անուն Ազգանունը">
+                </div>
+
+                <!-- Հյուրերի քանակ -->
+                <div class="w-full text-left">
+                    <label class="text-[9px] text-[#EFE9DE]/40 font-bold uppercase tracking-[0.2em] block mb-2 ml-1">Հյուրերի քանակը</label>
+                    <input type="number" id="guest-count" min="1" max="10" value="1"
+                           class="w-full border-b border-[#EFE9DE]/20 py-2 outline-none text-[#EFE9DE] focus:border-[#EFE9DE] transition-colors bg-transparent text-xl font-light">
+                </div>
+
+                <!-- Ում կողմից -->
+                <div class="w-full">
+                    <label class="text-[9px] text-[#EFE9DE]/40 font-bold uppercase tracking-[0.2em] block mb-4 text-center">Ում կողմից եք</label>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button type="button" onclick="selectSide('groom')" id="side-groom"
+                            class="py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 bg-[#EFE9DE] text-black">Փեսայի</button>
+                        <button type="button" onclick="selectSide('bride')" id="side-bride"
+                                class="py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 text-[#EFE9DE] bg-transparent hover:bg-[#EFE9DE]/10">Հարսի</button>
+                    </div>
+                </div>
+
+                <!-- Ներկայության Հաստատում -->
+                <div class="space-y-4 pt-2 text-center">
+                    <p class="text-[#EFE9DE]/80 text-sm font-light tracking-wide italic cursive">Կկարողանա՞ք ներկա գտնվել</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button type="button" onclick="selectStatus('yes')" id="btn-yes"
+                                class="flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/20 transition-all duration-300 bg-[#EFE9DE] text-black shadow-lg scale-105">
+                            <span class="text-2xl mb-1">🥂</span>
+                            <span class="text-[9px] font-bold uppercase tracking-tighter">Այո, կգամ</span>
+                        </button>
+                        <button type="button" onclick="selectStatus('no')" id="btn-no"
+                                class="flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/10 transition-all duration-300 text-[#EFE9DE]/60 bg-transparent hover:bg-[#EFE9DE]/5">
+                            <span class="text-2xl mb-1">🕊️</span>
+                            <span class="text-[9px] font-bold uppercase tracking-tighter">Ցավոք, ոչ</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ուղարկել Կոճակ -->
+                <button type="submit" id="submit-btn"
+                        class="w-full bg-[#EFE9DE] text-black py-4 rounded-full font-bold uppercase tracking-[0.3em] shadow-2xl active:scale-95 transition-all text-[10px] mt-8 hover:bg-opacity-90">
+                    Ուղարկել հաստատումը
+                </button>
+            </form>
+
+            <!-- Success Message -->
+            <div id="successWrapper" class="hidden flex flex-col items-center text-center py-12 animate-fadeIn transition-opacity duration-1000">
+                <span class="text-6xl mb-6">💍</span>
+                <p class="cursive text-[#EFE9DE] text-4xl leading-relaxed italic">Շնորհակալություն։<br>Ձեր պատասխանը ընդունված է։</p>
+                <div class="w-12 h-[1px] bg-[#EFE9DE]/20 mt-8"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <footer data-bg-index="0" class="w-full py-16 px-6 mt-20  flex flex-col items-center justify-center  relative z-10 text-center">
+            <div class="flex justify-center space-x-8 mb-10 overflow-hidden">
+                <a href="https://www.instagram.com/averoinvite.am?gwpx=MWI1Z3JvZW1ka3g0&utm_source=qr" target="_blank" class="text-white/40 hover:text-white transition-all duration-500 transform hover:scale-110">
                     <i class="fab fa-instagram text-2xl"></i>
                 </a>
             </div>
-            <h3 class="text-white font-extrabold tracking-[0.6em] uppercase text-2xl mb-4 opacity-80">AVERO</h3>
+
+            <h3 class="text-white font-extrabold tracking-[0.6em] uppercase text-2xl mb-4 opacity-80">
+                AVERO
+            </h3>
+
             <p class="text-[9px] text-white/30 tracking-[0.3em] uppercase font-light">
                 © 2026 Թվային հրավիրատոմսեր
             </p>
-            <div class="w-12 h-px bg-white/10 mt-6"></div>
+
+            <div class="w-12 h-[1px] bg-white/10 mt-6"></div>
         </footer>
+
+    </div>
 
     </div><!-- /main-content -->
 
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
+    // ═══════════════════════════════════════════════
+    //  ՎԻԴԵՈ ՆԱԽԱԲԱՑ
+    // ═══════════════════════════════════════════════
+    (function () {
+        const overlay = document.getElementById('intro-overlay');
+        const video = document.getElementById('intro-video');
+        const white = document.getElementById('intro-white');
+        const music = document.getElementById('bgMusic');
 
+        // Քանի վայրկյան առաջ (վիդեոյի ավարտից) սկսվի սպիտակելը
+        const WHITE_BEFORE_END = 1;   // վայրկյան
+        // Սպիտակի անցման տևողությունը (պետք է համընկնի CSS-ի #intro-white transition-ի հետ)
+        const WHITE_FADE_MS = 900;    // միլիվայրկյան
+
+        let started = false;
+        let opened = false;
+        let whiteStarted = false;
+        let musicStarted = false;
+
+        // Երաժշտության միացում (միայն վիդեոյի ավարտից հետո, մեկ անգամ)
+        function startMusic() {
+            if (!music || musicStarted) return;
+            musicStarted = true;
+            music.muted = false;
+
+            const p = music.play();
+            if (p && typeof p.then === 'function') {
+                p.then(() => setMusicPlaying(true)).catch(() => {
+                    // iPhone-ը կարող է արգելափակել՝ այդ դեպքում առաջին հպումից/սքրոլից հետո կմիանա
+                    musicStarted = false;
+                    const retry = () => {
+                        if (musicStarted) return;
+                        musicStarted = true;
+                        music.play().then(() => setMusicPlaying(true)).catch(() => { musicStarted = false; });
+                        ['touchstart', 'click', 'scroll'].forEach(ev =>
+                            window.removeEventListener(ev, retry));
+                    };
+                    ['touchstart', 'click', 'scroll'].forEach(ev =>
+                        window.addEventListener(ev, retry, { passive: true }));
+                });
+            }
+        }
+
+        // Հրավիրատոմսի բացում (սպիտակելուց կամ վիդեոյի ավարտից հետո)
+        function openInvitation() {
+            if (opened) return;
+            opened = true;
+
+            window.scrollTo(0, 0);
+
+            // Հիմնական բովանդակությունը հայտնվում է, նախաբացը անհետանում է
+            document.body.classList.add('open');
+            overlay.classList.add('fade-out');
+
+            // AOS-ի մեկնարկ, որ առաջին էջի անիմացիաները երևան
+            if (typeof AOS !== 'undefined') {
+                AOS.init({ duration: 1000, once: true });
+            }
+
+            // Երաժշտությունը միանում է հենց հիմա՝ վիդեոյի ավարտից հետո
+            startMusic();
+
+            setTimeout(() => {
+                overlay.style.display = 'none';
+                video.pause();
+            }, 950);
+        }
+
+        // Հետևում ենք վիդեոյի ավարտին (rAF՝ timeupdate-ից ավելի ճշգրիտ է)
+        function watchVideoEnd() {
+            if (opened) return;
+
+            const remaining = video.duration - video.currentTime;
+
+            if (!whiteStarted && isFinite(remaining) && remaining <= WHITE_BEFORE_END) {
+                whiteStarted = true;
+                white.classList.add('show');                          // վիդեոն սահուն սպիտակում է
+                setTimeout(openInvitation, WHITE_FADE_MS);           // սպիտակը լրիվ դառնալուն պես բացվում է էջը
+            }
+            requestAnimationFrame(watchVideoEnd);
+        }
+
+        // Սեղմելիս վիդեոն միանում է
+        function startVideo() {
+            if (started) return;
+            started = true;
+
+            // Երաժշտության «ապաշրջափակում» iPhone-ի համար՝ անձայն.
+            // play()-ից անմիջապես հետո pause(), որ երգը ընդհանրապես չլսվի
+            if (music) {
+                try {
+                    music.muted = true;
+                    const up = music.play();
+                    music.pause();
+                    if (up && typeof up.catch === 'function') up.catch(() => {});
+                    music.currentTime = 0;
+                    music.muted = false;
+                } catch (e) { music.muted = false; }
+            }
+
+            const p = video.play();
+            if (p && typeof p.catch === 'function') {
+                p.catch(() => {
+                    // Եթե ձայնով չի թողնում՝ փորձում ենք անձայն
+                    video.muted = true;
+                    video.play().catch(() => openInvitation());
+                });
+            }
+
+            requestAnimationFrame(watchVideoEnd);
+        }
+
+        // Բեռնում ենք առաջին կադրը, որ սպիտակ էկրան չլինի
+        video.load();
+        video.addEventListener('loadedmetadata', function () {
+            try { video.currentTime = 0.001; } catch (e) {}
+        });
+
+        overlay.addEventListener('click', startVideo);
+        overlay.addEventListener('touchend', function (e) { e.preventDefault(); startVideo(); }, { passive: false });
+
+        // Պահեստային տարբերակ՝ եթե սպիտակելը ինչ-ինչ պատճառով չաշխատի
+        video.addEventListener('ended', openInvitation);
+
+        // Եթե վիդեոն չբեռնվեց՝ չմնանք փակ էկրանի վրա
+        video.addEventListener('error', openInvitation);
+        const src = video.querySelector('source');
+        if (src) src.addEventListener('error', openInvitation);
+    })();
+
+    // 2. Ֆոնային նկարների ցանկը (սքրոլլով փոխվող, 6 նկար)
+    const bgImages = [
+        "https://i.pinimg.com/1200x/aa/26/61/aa2661bfea290c1b22ef16cc0ead4c96.jpg",
+        "https://i.pinimg.com/1200x/12/18/44/121844a54bc5ac8da2d430e87838478c.jpg",
+        "https://i.pinimg.com/1200x/40/db/16/40db16f4a8975fa6489fc2b6c8e2e781.jpg",
+        "https://i.pinimg.com/1200x/d8/2c/b7/d82cb725d49daf96586f76b16c25fc69.jpg",
+        "https://i.pinimg.com/736x/6b/7f/46/6b7f469193682539e4300f50a69744ab.jpg",
+        "https://i.pinimg.com/1200x/34/31/bc/3431bc9d90e9bc09b154d0fe1279a2cb.jpg"
+    ];
+
+    // Նկարները նախապես բեռնում ենք, որ փոխվելիս դատարկ պահ չլինի
+    bgImages.forEach(src => { const im = new Image(); im.src = src; });
+
+    const layer1 = document.getElementById('bg-layer-1');
+    const layer2 = document.getElementById('bg-layer-2');
+    let activeLayer = layer1;
+    let inactiveLayer = layer2;
+    let currentBgIndex = 0;
+
+    function switchBackground(newIndex) {
+        if (newIndex === currentBgIndex) return;
+        currentBgIndex = newIndex;
+        inactiveLayer.style.backgroundImage = `url('${bgImages[newIndex]}')`;
+        // Փոքր հապաղում, որ բրաուզերը հասցնի բեռնել նկարը մինչև fade
+        requestAnimationFrame(() => {
+            inactiveLayer.style.opacity = '1';
+            activeLayer.style.opacity = '0';
+            const temp = activeLayer;
+            activeLayer = inactiveLayer;
+            inactiveLayer = temp;
+        });
+    }
+
+    // Ֆոնը փոխվում է սքրոլի տոկոսի հիման վրա՝ ամբողջ երկարությունը բաժանված է bgImages.length հավասար մասի
+    function updateBackgroundByScroll() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (docHeight <= 0) return;
+        const progress = Math.min(Math.max(window.scrollY / docHeight, 0), 0.9999);
+        const idx = Math.floor(progress * bgImages.length);
+        switchBackground(idx);
+    }
+    window.addEventListener('resize', updateBackgroundByScroll);
+
+    // 3. Ֆոնի Scale էֆեկտը սքրոլլի ժամանակ + Progress bar + ֆոնի փոփոխություն
+    const progressBar = document.getElementById('scrollProgress');
 
     window.addEventListener('scroll', function() {
-    const path = document.getElementById('wedding-path');
-    const king = document.getElementById('king-piece');
-    const queen = document.getElementById('queen-piece');
-    const mapContainer = document.querySelector('#scroll-path-section .max-w-\\[400px\\]');
+        const scrollPos = window.scrollY;
 
-    if (!path || !king || !queen || !mapContainer) return;
+        let scaleValue = 1 + (Math.min(scrollPos / 5000, 0.05));
+        const transformStyle = `scale(${scaleValue})`;
 
-    const pathLength = path.getTotalLength();
-    const rect = mapContainer.getBoundingClientRect();
+        [layer1, layer2].forEach(l => {
+            l.style.transform = transformStyle;
+        });
 
-    const scrollFraction = Math.max(0, Math.min(1, (window.innerHeight / 2 - rect.top) / rect.height));
-    const point = path.getPointAtLength(scrollFraction * pathLength);
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? (scrollPos / docHeight) * 100 : 0;
+        progressBar.style.width = pct + '%';
 
-    const startSpread = 100;
-    const minGap = 15;
+        updateBackgroundByScroll();
+    });
 
-    let currentSpread = startSpread * Math.pow(1 - scrollFraction, 10);
-    const finalSpread = Math.max(minGap, currentSpread);
+    // 4. Փայլող մասնիկներ (sparkles)
+    const particleContainer = document.getElementById('particles');
+    const PARTICLE_COUNT = 18;
+    for (let i = 0; i < PARTICLE_COUNT; i++) {
+        const s = document.createElement('div');
+        s.className = 'sparkle';
+        s.style.left = Math.random() * 100 + '%';
+        s.style.animationDuration = (8 + Math.random() * 10) + 's';
+        s.style.animationDelay = (Math.random() * 12) + 's';
+        s.style.width = s.style.height = (2 + Math.random() * 3) + 'px';
+        particleContainer.appendChild(s);
+    }
 
-    const scaleX = mapContainer.offsetWidth / 400;
-    const scaleY = mapContainer.offsetHeight / 1450;
+    // 5. ՔՈ ՍԻՐՈՒՆ ԱՆԻՄԱՑԻԱՆ (Զուգահեռ բացվող տառեր)
+document.querySelectorAll('[data-line]').forEach(lineElement => {
+    // textContent (ոչ թե innerText)՝ որովհետև .main-content-ը սկզբում visibility:hidden է,
+    // և այդ դեպքում innerText-ը դատարկ տող է վերադարձնում
+    const text = lineElement.textContent.trim().replace(/\s+/g, ' ');
+    lineElement.innerHTML = '';
 
-    const x = point.x * scaleX;
-    const y = point.y * scaleY;
+    text.split(' ').forEach(word => {
+        const wordSpan = document.createElement('span');
+        wordSpan.className = 'word mr-2 inline-block whitespace-nowrap';
 
-    king.style.left = `${x - finalSpread - 20}px`;
-    king.style.top = `${y - 20}px`;
+        word.split('').forEach((char, index) => {
+            const charSpan = document.createElement('span');
+            charSpan.textContent = char;
+            charSpan.className = 'char';
 
-    queen.style.left = `${x + finalSpread - 18}px`;
-    queen.style.top = `${y - 18}px`;
+            charSpan.style.transitionDelay = `${index * 0.1}s`;
+
+            wordSpan.appendChild(charSpan);
+        });
+        lineElement.appendChild(wordSpan);
+    });
 });
 
-    // ═══════════════════════════════════════════════
-    //  STATE
-    // ═══════════════════════════════════════════════
-    let selectedSide   = 'groom';
-    let selectedStatus = 'yes';
-    let envelopeOpened = false;
+// 6. Intersection Observer՝ տեքստերի բացման համար
+const options = { threshold: 0.1 };
+const revealOnScroll = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('reveal');
 
-    // ═══════════════════════════════════════════════
-    //  ENVELOPE OPEN
-    // ═══════════════════════════════════════════════
-    function openEnvelope() {
-        if (envelopeOpened) return;
-        envelopeOpened = true;
+            const lines = entry.target.querySelectorAll('[data-line]');
+            lines.forEach(line => line.classList.add('reveal'));
 
-        document.body.classList.add('open');
-        document.body.style.backgroundColor = 'white';
-
-        // Music
-        const music    = document.getElementById('bgMusic');
-        const musicBtn = document.getElementById('musicBtn');
-
-        musicBtn.classList.remove('hidden');
-        musicBtn.classList.add('flex');
-
-        music.play()
-            .then(() => setMusicPlaying(true))
-            .catch(() => { /* autoplay blocked — user taps play */ });
-
-        // Envelope animation
-        document.getElementById('env-front').classList.add('open-anim');
-        document.getElementById('env-back').classList.add('open-anim');
-        document.getElementById('env-seal').classList.add('open-anim');
-
-        setTimeout(() => {
-            document.getElementById('envelope-container').style.display = 'none';
-            AOS.init({ duration: 1000, once: true });
-            initScrollAnimations();
-            startCountdown();
-        }, 1000);
-    }
-
-    // ═══════════════════════════════════════════════
-    //  MUSIC TOGGLE
-    // ═══════════════════════════════════════════════
-    function toggleMusic(event) {
-        event.stopPropagation();
-        const music = document.getElementById('bgMusic');
-        if (music.paused) {
-            music.play().then(() => setMusicPlaying(true));
-        } else {
-            music.pause();
-            setMusicPlaying(false);
+            revealOnScroll.unobserve(entry.target);
         }
-    }
+    });
+}, options);
 
-    function setMusicPlaying(playing) {
-        const musicBtn  = document.getElementById('musicBtn');
-        const playIcon  = document.getElementById('play-icon');
-        const pauseIcon = document.getElementById('pause-icon');
+document.querySelectorAll('[data-line]').forEach(line => {
+    revealOnScroll.observe(line.closest('section') || line.parentElement);
+});
 
-        if (playing) {
-            musicBtn.classList.add('music-playing');
-            playIcon.classList.add('hidden');
-            pauseIcon.classList.remove('hidden');
-            pauseIcon.classList.add('flex');
-        } else {
-            musicBtn.classList.remove('music-playing');
-            playIcon.classList.remove('hidden');
-            pauseIcon.classList.add('hidden');
-            pauseIcon.classList.remove('flex');
-        }
-    }
-
-    // ═══════════════════════════════════════════════
-    //  SCROLL ANIMATIONS
-    // ═══════════════════════════════════════════════
-    function initScrollAnimations() {
-        // Background blur on scroll
-        const bg = document.getElementById('main-bg');
-        window.addEventListener('scroll', () => {
-            if (!bg) return;
-            const s = window.scrollY;
-            bg.style.filter    = `blur(${Math.min(s / 150, 2)}px) brightness(${Math.max(0.8 - s / 3000, 0.65)})`;
-            bg.style.transform = `scale(${1 + Math.min(s / 5000, 0.05)})`;
-        }, { passive: true });
-
-        // Reveal observer
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    }
-
-    // ═══════════════════════════════════════════════
-    //  COUNTDOWN
-    // ═══════════════════════════════════════════════
-    let countdownInterval = null;
-
-    function startCountdown() {
-        updateCountdown();
-        countdownInterval = setInterval(updateCountdown, 1000);
-    }
+        // 7. ՀԵՏՀԱՇՎԱՐԿԻ ՖՈՒՆԿՑԻԱ
 function updateCountdown() {
-    // Սահմանում ենք հարսանիքի օրը (ժամը 10:30-ին, օրինակ)
-    const weddingDate = new Date("October 26, 2026 10:30:00").getTime();
+    const weddingDate = new Date("February 1, 2027 12:00:00").getTime();
     const now = new Date().getTime();
     const gap = weddingDate - now;
 
     if (gap > 0) {
-        // Ժամանակի հաշվարկը
         const second = 1000;
         const minute = second * 60;
         const hour = minute * 60;
@@ -839,88 +987,255 @@ function updateCountdown() {
         const m = Math.floor((gap % hour) / minute);
         const s = Math.floor((gap % minute) / second);
 
-        // Թվերի արտացոլումը (0-ն ավելացնում ենք դիմացից, եթե < 10)
         document.getElementById("days").innerText = d < 10 ? "0" + d : d;
         document.getElementById("hours").innerText = h < 10 ? "0" + h : h;
         document.getElementById("minutes").innerText = m < 10 ? "0" + m : m;
         document.getElementById("seconds").innerText = s < 10 ? "0" + s : s;
     } else {
-        // Եթե օրը հասել է
         document.getElementById("days").parentElement.parentElement.innerHTML =
             "<p class='cursive text-2xl tracking-widest animate-pulse'>Մեր մեծ օրը եկել է...</p>";
     }
 }
 
-// Յուրաքանչյուր վայրկյանը մեկ թարմացնում ենք
 setInterval(updateCountdown, 1000);
 updateCountdown();
 
-    // ═══════════════════════════════════════════════
-    //  RSVP — Side / Status selectors
-    // ═══════════════════════════════════════════════
-    const BASE_BTN     = 'py-3 border border-white/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 ';
-    const ACTIVE_BTN   = 'bg-white text-black';
-    const INACTIVE_BTN = 'text-white bg-transparent hover:bg-white/10';
+let selectedSide = 'groom';
+let selectedStatus = 'yes';
 
-    const BASE_STATUS     = 'flex flex-col items-center p-5 rounded-[30px] border transition-all duration-300 ';
-    const ACTIVE_STATUS   = 'border-white/20 bg-white text-black shadow-lg scale-105';
-    const INACTIVE_STATUS = 'border-white/10 text-white/60 bg-transparent hover:bg-white/5';
+function selectSide(side) {
+    selectedSide = side;
+    const groomBtn = document.getElementById('side-groom');
+    const brideBtn = document.getElementById('side-bride');
 
-    function selectSide(side) {
-        selectedSide = side;
-        document.getElementById('side-groom').className = BASE_BTN + (side === 'groom' ? ACTIVE_BTN : INACTIVE_BTN);
-        document.getElementById('side-bride').className = BASE_BTN + (side === 'bride' ? ACTIVE_BTN : INACTIVE_BTN);
+    groomBtn.className = "py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 text-[#EFE9DE] bg-transparent hover:bg-[#EFE9DE]/10";
+    brideBtn.className = "py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 text-[#EFE9DE] bg-transparent hover:bg-[#EFE9DE]/10";
+
+    if (side === 'groom') {
+        groomBtn.className = "py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 bg-[#EFE9DE] text-black";
+    } else {
+        brideBtn.className = "py-3 border border-[#EFE9DE]/10 rounded-full text-[10px] font-medium uppercase tracking-widest transition-all duration-300 bg-[#EFE9DE] text-black";
+    }
+}
+
+function selectStatus(status) {
+    selectedStatus = status;
+    const yesBtn = document.getElementById('btn-yes');
+    const noBtn = document.getElementById('btn-no');
+
+    yesBtn.className = "flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/10 transition-all duration-300 text-[#EFE9DE]/60 bg-transparent hover:bg-[#EFE9DE]/5";
+    noBtn.className = "flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/10 transition-all duration-300 text-[#EFE9DE]/60 bg-transparent hover:bg-[#EFE9DE]/5";
+
+    if (status === 'yes') {
+        yesBtn.className = "flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/20 transition-all duration-300 bg-[#EFE9DE] text-black shadow-lg scale-105";
+    } else {
+        noBtn.className = "flex flex-col items-center p-5 rounded-[30px] border border-[#EFE9DE]/20 transition-all duration-300 bg-[#EFE9DE] text-black shadow-lg scale-105";
+    }
+}
+
+// Ֆորմայի ուղարկումը
+document.getElementById('rsvp-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    document.getElementById('rsvp-form').style.display = 'none';
+    document.getElementById('successWrapper').classList.remove('hidden');
+    document.getElementById('successWrapper').classList.add('flex');
+
+    document.getElementById('successWrapper').style.opacity = 0;
+    setTimeout(() => {
+        document.getElementById('successWrapper').style.opacity = 1;
+    }, 50);
+});
+
+
+// 8. ԱՄՍԱԹՎԻ ԲԱՑՄԱՆ ԷՖԵԿՏ (Click → սրտիկների պայթյուն + «ֆլիպ-սլոտ» թվեր)
+function revealDate() {
+    const btn = document.getElementById('dateRevealBtn');
+    const dateEl = document.getElementById('weddingDateText');
+    if (!btn || !dateEl || btn.disabled) return;
+    btn.disabled = true;
+
+    const finalText = "01 . 02 . 2027";
+    const rect = btn.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+
+    for (let i = 0; i < 14; i++) {
+        const heart = document.createElement('span');
+        heart.textContent = '♥';
+        heart.style.cssText = `position:fixed;left:${cx}px;top:${cy}px;color:#EFE9DE;
+            font-size:${8 + Math.random() * 10}px;opacity:0.9;pointer-events:none;z-index:100;
+            transition:all 1.1s cubic-bezier(.2,.7,.3,1);`;
+        document.body.appendChild(heart);
+        const angle = Math.random() * Math.PI * 2;
+        const dist = 50 + Math.random() * 70;
+        requestAnimationFrame(() => {
+            heart.style.left = (cx + Math.cos(angle) * dist) + 'px';
+            heart.style.top = (cy + Math.sin(angle) * dist - 30) + 'px';
+            heart.style.opacity = '0';
+            heart.style.transform = 'scale(0.3)';
+        });
+        setTimeout(() => heart.remove(), 1200);
     }
 
-    function selectStatus(status) {
-        selectedStatus = status;
-        document.getElementById('btn-yes').className = BASE_STATUS + (status === 'yes' ? ACTIVE_STATUS : INACTIVE_STATUS);
-        document.getElementById('btn-no').className  = BASE_STATUS + (status === 'no'  ? ACTIVE_STATUS : INACTIVE_STATUS);
-    }
+    btn.style.transition = 'all .5s ease';
+    btn.style.opacity = '0';
+    btn.style.transform = 'scale(0.6)';
+    setTimeout(() => { btn.style.display = 'none'; }, 500);
 
-    // ═══════════════════════════════════════════════
-    //  RSVP — Form submit (Զուտ Վիզուալ Տարբերակ)
-    // ═══════════════════════════════════════════════
-    document.getElementById('rsvp-form').addEventListener('submit', function (e) {
-        e.preventDefault(); // Կանխում ենք էջի թարմացումը
+    dateEl.style.display = 'inline-block';
+    dateEl.style.opacity = '1';
+    dateEl.innerHTML = '';
 
-        const name = document.getElementById('guest-name').value.trim();
+    finalText.split('').forEach((ch, i) => {
+        const span = document.createElement('span');
+        span.style.display = 'inline-block';
+        span.textContent = /[0-9]/.test(ch) ? '0' : ch;
+        dateEl.appendChild(span);
 
-        if (!name) {
-            const nameInput = document.getElementById('guest-name');
-            nameInput.focus();
-            nameInput.classList.add('border-red-400');
-            return;
-        }
-
-        // Միանգամից սկսում ենք ֆորմայի անհետացման վիզուալ էֆեկտը
-        const content = document.getElementById('rsvp-content');
-        content.style.opacity = '0';
-        content.style.transform = 'translateY(-10px)';
-
-        // 300մվ հետո փոխում ենք HTML-ը շնորհակալական նամակով
-        setTimeout(() => {
-            content.innerHTML = `
-                <div class="py-12 text-center opacity-0 transform translate-y-4 transition-all duration-700 ease-out" id="success-animation">
-                    <span class="text-6xl mb-6 block animate-bounce">✨💍✨</span>
-                    <h3 class="text-2xl font-bold text-white mb-4">Շնորհակալություն</h3>
-                    <p class="italic text-lg text-white/80">Ձեր պատասխանը հաջողությամբ գրանցվել է:</p>
-                    <div class="w-12 h-px bg-white/20 mx-auto mt-8"></div>
-                </div>`;
-
-            content.style.opacity = '1';
-            content.style.transform = 'translateY(0)';
-
-            // Սահուն միացնում ենք ներքին տեքստի slide-up էֆեկտը
-            setTimeout(() => {
-                const successAnim = document.getElementById('success-animation');
-                if (successAnim) {
-                    successAnim.classList.remove('opacity-0', 'translate-y-4');
-                    successAnim.classList.add('opacity-100', 'translate-y-0');
+        if (/[0-9]/.test(ch)) {
+            let ticks = 0;
+            const maxTicks = 12 + i * 3;
+            const spin = setInterval(() => {
+                span.textContent = Math.floor(Math.random() * 10);
+                ticks++;
+                if (ticks >= maxTicks) {
+                    clearInterval(spin);
+                    span.textContent = ch;
+                    span.style.transition = 'text-shadow .4s ease';
+                    span.style.textShadow = '0 0 14px rgba(239,233,222,0.95)';
+                    setTimeout(() => { span.style.textShadow = 'none'; }, 500);
                 }
-            }, 50);
-        }, 300);
+            }, 45);
+        }
     });
-    </script>
+}
+
+// 9. ՕՐԱՑՈՒՅՑԻ ԽԱՂ — փակ օրը սեղմելիս «պտտվում» է ու բացվում
+function revealDay(el, finalValue, tooltipText, isBig) {
+    const valueEl = el.querySelector('.day-value');
+    if (!valueEl || el.classList.contains('spinning')) return;
+    el.classList.add('spinning');
+
+    let ticks = 0;
+    const maxTicks = 10 + Math.floor(Math.random() * 6);
+    const spin = setInterval(() => {
+        valueEl.textContent = Math.floor(Math.random() * 28) + 1;
+        ticks++;
+        if (ticks >= maxTicks) {
+            clearInterval(spin);
+            valueEl.textContent = finalValue;
+            valueEl.style.transition = 'text-shadow .4s ease';
+            valueEl.style.textShadow = '0 0 14px rgba(239,233,222,0.9)';
+            setTimeout(() => { valueEl.style.textShadow = 'none'; }, 500);
+            el.classList.remove('opacity-60');
+            el.classList.remove('spinning');
+            el.classList.remove('day-locked');
+            dayTooltip(el, tooltipText, isBig);
+        }
+    }, 55);
+}
+
+function dayTooltip(el, text, isBigDay) {
+    document.querySelectorAll('.day-tooltip').forEach(t => t.remove());
+
+    const tip = document.createElement('div');
+    tip.className = 'day-tooltip';
+    tip.textContent = text;
+    if (isBigDay) {
+        tip.style.boxShadow = '0 4px 20px rgba(239,233,222,0.5)';
+    }
+    document.body.appendChild(tip);
+
+    const rect = el.getBoundingClientRect();
+    tip.style.left = (rect.left + rect.width / 2) + 'px';
+    tip.style.top = rect.top + 'px';
+
+    requestAnimationFrame(() => tip.classList.add('show'));
+
+    setTimeout(() => {
+        tip.classList.remove('show');
+        setTimeout(() => tip.remove(), 400);
+    }, 1600);
+}
+
+// 10. ՕՐՎԱ ԾՐԱԳՐԻ TIMELINE — գիծն աճում է, ժամերը բացվում են slot-էֆեկտով
+function spinTimeValue(el, finalText) {
+    if (el.dataset.done) return;
+    el.dataset.done = '1';
+    let ticks = 0;
+    const maxTicks = 14;
+    const spin = setInterval(() => {
+        const hh = String(Math.floor(Math.random() * 24)).padStart(2, '0');
+        const mm = String(Math.floor(Math.random() * 60)).padStart(2, '0');
+        el.textContent = hh + ':' + mm;
+        ticks++;
+        if (ticks >= maxTicks) {
+            clearInterval(spin);
+            el.textContent = finalText;
+            el.style.transition = 'text-shadow .4s ease';
+            el.style.textShadow = '0 0 14px rgba(239,233,222,0.9)';
+            setTimeout(() => { el.style.textShadow = 'none'; }, 500);
+        }
+    }, 60);
+}
+
+(function initTimeline() {
+    const fill = document.getElementById('timeline-fill');
+    const steps = { 1: 33, 2: 66, 3: 100 };
+    const events = document.querySelectorAll('.timeline-event');
+    if (!events.length) return;
+
+    const timelineObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                const step = entry.target.getAttribute('data-step');
+                if (fill && steps[step]) fill.style.height = steps[step] + '%';
+
+                const timeEl = entry.target.querySelector('.time-value');
+                if (timeEl) spinTimeValue(timeEl, timeEl.getAttribute('data-final'));
+
+                timelineObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    events.forEach((ev) => timelineObserver.observe(ev));
+})();
+
+// ═══════════════════════════════════════════════
+//  ԵՐԱԺՇՏՈՒԹՅԱՆ ԿԱՌԱՎԱՐՈՒՄ
+// ═══════════════════════════════════════════════
+function setMusicPlaying(playing) {
+    const icon = document.getElementById('musicIcon');
+    const ring = document.getElementById('musicRing');
+    if (!icon || !ring) return;
+
+    if (playing) {
+        icon.classList.remove('fa-play', 'ml-0.5');
+        icon.classList.add('fa-pause');
+        ring.classList.add('animate-spin', 'opacity-100');
+    } else {
+        icon.classList.remove('fa-pause');
+        icon.classList.add('fa-play', 'ml-0.5');
+        ring.classList.remove('animate-spin', 'opacity-100');
+    }
+}
+
+function toggleMusic(event) {
+    if (event) event.stopPropagation();
+    const music = document.getElementById('bgMusic');
+    if (!music) return;
+
+    if (music.paused) {
+        music.play().then(() => setMusicPlaying(true)).catch(err => {
+            console.log("Նվագարկման սպասում (User interaction required)");
+        });
+    } else {
+        music.pause();
+        setMusicPlaying(false);
+    }
+}
+</script>
 </body>
 </html>
