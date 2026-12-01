@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0908">
+  <meta name="description" content="An intimate birthday night. You are invited to celebrate with ARPI.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AFTERGLOW — ARPI turns 25">
+  <meta property="og:description" content="One night. A thousand memories. Join ARPI for a birthday celebration.">
+  <meta property="og:image" content="assets/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>AFTERGLOW — ARPI turns 25</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="event.config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="AFTERGLOW home">
+      <span class="brand-mark">A<span>✦</span></span>
+      <span class="brand-copy"><strong>AFTERGLOW</strong><small>AN EVENING TO REMEMBER</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#story" data-i18n="navStory">Հրավերը</a>
+      <a href="#program" data-i18n="navProgram">Ծրագիր</a>
+      <a href="#film" data-i18n="navFilm">Տեսանյութ</a>
+      <a href="#gallery" data-i18n="navGallery">Պահեր</a>
+      <a href="#rsvp" data-i18n="navRsvp">RSVP</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Choose language">
+        <button class="lang-btn is-active" type="button" data-lang-choice="hy" aria-pressed="true">ՀԱՅ</button>
+        <button class="lang-btn" type="button" data-lang-choice="ru" aria-pressed="false">РУС</button>
+      </div>
+      <button class="icon-button share-button" id="shareButton" type="button" aria-label="Share invitation" title="Share invitation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m0 0L7.5 7.5M12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      </button>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" type="button"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Birthday invitation cover">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-side-note">YEREVAN <span>•</span> 2027</div>
+      <div class="hero-content">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">ՄԵԿ ԳԻՇԵՐ • ՀԱՏՈՒԿ ՊԱՀԵՐ</p>
+        <h1 class="hero-title reveal"><span class="hero-name" id="eventName">ARPI</span><span class="hero-age"><i>the</i> <b id="eventAge">25</b></span></h1>
+        <div class="hero-rule reveal"><span></span><em data-i18n="heroTag">A NIGHT TO REMEMBER</em><span></span></div>
+        <p class="hero-copy reveal" data-i18n="heroCopy">Սիրով հրավիրում եմ քեզ՝ միասին նշելու իմ ծննդյան երեկոն։</p>
+        <div class="hero-date reveal"><span id="eventDateLabel">17 / 07 / 2027</span><i></i><span id="eventTimeLabel">19:00</span><i></i><span>YEREVAN</span></div>
+        <div class="hero-buttons reveal">
+          <a class="button button-gold" href="#story"><span data-i18n="heroButton">ԲԱՑԵԼ ՀՐԱՎԵՐԸ</span><span class="button-arrow">↘</span></a>
+          <button class="music-control" id="musicToggle" type="button" aria-pressed="false">
+            <span class="music-disc"><span class="music-bars"><i></i><i></i><i></i><i></i></span></span>
+            <span class="music-label"><strong data-i18n="musicLabel">Միացնել երաժշտությունը</strong><small id="musicState" data-i18n="musicOff">SOUND OFF</small></span>
+          </button>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>AFTERGLOW / INVITATION Nº 025</span><a href="#story" aria-label="Scroll down"><span data-i18n="scroll">ՍԿՐՈԼԼ ԱՆԵԼ</span><b>↓</b></a><span>17—07—2027</span></div>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-index reveal"><span>01</span><i></i><span data-i18n="storyIndex">ՀՐԱՎԵՐ</span></div>
+      <div class="story-inner">
+        <p class="eyebrow reveal" data-i18n="storyEyebrow">SAVE THE EVENING</p>
+        <h2 class="display-quote reveal"><span data-i18n="storyLine1">Մի երեկո,</span><br><em data-i18n="storyLine2">հազար հիշողություն։</em></h2>
+        <p class="story-text reveal" data-i18n="storyText">Լավագույն պահերը ստեղծվում են միասին։ Եկ կիսենք այս օրը երաժշտությամբ, ջերմությամբ, սիրելի մարդկանցով ու մինչև ուշ գիշեր ձգվող ժպիտներով։</p>
+        <div class="story-signature reveal"><span class="signature-line"></span><span>with love, <b id="signatureName">ARPI</b></span><span class="signature-line"></span></div>
+      </div>
+      <div class="story-photo reveal">
+        <img src="assets/images/gallery-terrace.jpg" alt="Warm lights at an evening birthday party" loading="lazy">
+        <span class="photo-caption" data-i18n="storyPhotoCaption">ԼՈՒՅՍԵՐ • ԵՐԱԺՇՏՈՒԹՅՈՒՆ • ՄԵՐ ՄԱՐԴԻԿ</span>
+      </div>
+    </section>
+
+    <section class="countdown-section section-pad" aria-label="Countdown">
+      <div class="section-index reveal"><span>02</span><i></i><span data-i18n="countIndex">ՄԻՆՉԵՎ ՀԱՆԴԻՊՈՒՄԸ</span></div>
+      <div class="countdown-heading reveal">
+        <p class="eyebrow" data-i18n="countEyebrow">THE NIGHT IS GETTING CLOSER</p>
+        <h2 class="section-title" data-i18n="countTitle">Հաշվում ենք օրերը</h2>
+      </div>
+      <div class="countdown-grid reveal" id="countdown" aria-live="off">
+        <div class="count-unit"><strong id="days">000</strong><span data-i18n="days">ՕՐ</span></div>
+        <div class="count-separator">:</div>
+        <div class="count-unit"><strong id="hours">00</strong><span data-i18n="hours">ԺԱՄ</span></div>
+        <div class="count-separator">:</div>
+        <div class="count-unit"><strong id="minutes">00</strong><span data-i18n="minutes">ՐՈՊԵ</span></div>
+        <div class="count-separator">:</div>
+        <div class="count-unit"><strong id="seconds">00</strong><span data-i18n="seconds">ՎԱՅՐԿՅԱՆ</span></div>
+      </div>
+      <p class="countdown-note reveal" id="countNote">17 ՀՈՒԼԻՍԻ 2027 • 19:00 • ԵՐԵՎԱՆ</p>
+    </section>
+
+    <section class="program-section section-pad" id="program">
+      <div class="program-heading">
+        <div class="section-index reveal"><span>03</span><i></i><span data-i18n="programIndex">ԵՐԵԿՈՅԻ ԸՆԹԱՑՔԸ</span></div>
+        <div class="reveal"><p class="eyebrow" data-i18n="programEyebrow">A LITTLE PLAN FOR A BIG NIGHT</p><h2 class="section-title" data-i18n="programTitle">Երեկոյի ծրագիրը</h2></div>
+      </div>
+      <div class="program-layout">
+        <div class="program-image reveal"><img src="assets/images/gallery-cake.jpg" alt="Birthday cake with glowing candles" loading="lazy"><span>THE MAIN CHARACTER<br>IS THE CAKE.</span></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-time">19:00</span><div class="timeline-marker"></div><div><h3 data-i18n="time1Title">Ժամանում և ողջույն</h3><p data-i18n="time1Desc">Առաջին բաժակները, լուսանկարները և ջերմ գրկախառնությունները։</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-time">20:00</span><div class="timeline-marker"></div><div><h3 data-i18n="time2Title">Ընթրիք և զրույցներ</h3><p data-i18n="time2Desc">Համեղ ուտեստներ, սիրելի մարդիկ և երկար զրույցներ։</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-time">21:30</span><div class="timeline-marker"></div><div><h3 data-i18n="time3Title">Տորթի պահը</h3><p data-i18n="time3Desc">Մոմեր, ցանկություններ և մի փոքր կախարդանք։</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-time">22:00</span><div class="timeline-marker"></div><div><h3 data-i18n="time4Title">Երաժշտություն և պարեր</h3><p data-i18n="time4Desc">Գիշերը դեռ նոր է սկսվում։</p></div></article>
+        </div>
+      </div>
+      <div class="dress-code reveal"><span class="dress-icon">✦</span><div><small data-i18n="dressLabel">DRESS CODE</small><strong data-i18n="dressCode">BLACK • GOLD • YOUR BEST LOOK</strong></div><span class="dress-note" data-i18n="dressNote">Հագնվիր այնպես, որ քեզ հիանալի զգաս։</span></div>
+    </section>
+
+    <section class="film-section section-pad" id="film">
+      <div class="section-index reveal"><span>04</span><i></i><span data-i18n="filmIndex">ՓՈՔՐԻԿ ՏԵՍԱՆՅՈՒԹ</span></div>
+      <div class="film-heading reveal"><p class="eyebrow" data-i18n="filmEyebrow">A FEW SECONDS OF THE MOOD</p><h2 class="section-title" data-i18n="filmTitle">Մինչ կհանդիպենք…</h2><p data-i18n="filmCopy">Մի փոքր նախադիտում այն տրամադրությունից, որը սպասում է մեզ։</p></div>
+      <div class="film-frame reveal">
+        <video id="eventVideo" controls playsinline preload="metadata" poster="assets/images/hero.jpg">
+          <source src="assets/video/afterglow-moments.mp4" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+        <div class="film-label"><span>AFTERGLOW FILM</span><span>00:10 / 2027</span></div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-index reveal"><span>05</span><i></i><span data-i18n="galleryIndex">ՏՐԱՄԱԴՐՈՒԹՅՈՒՆ</span></div>
+      <div class="gallery-heading reveal"><div><p class="eyebrow" data-i18n="galleryEyebrow">THE DETAILS MATTER</p><h2 class="section-title" data-i18n="galleryTitle">Երեկոյի տրամադրությունը</h2></div><p data-i18n="galleryCopy">Լույսեր, ծաղիկներ, տորթ ու այն փոքրիկ դետալները, որոնք երեկոն դարձնում են հիշարժան։</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-card gallery-tall reveal" type="button" data-gallery="assets/images/hero.jpg" aria-label="Open birthday evening photo"><img src="assets/images/hero.jpg" alt="Candlelit birthday terrace with cake" loading="lazy"><span>01 <i>THE NIGHT</i></span></button>
+        <button class="gallery-card reveal" type="button" data-gallery="assets/images/gallery-cake.jpg" aria-label="Open birthday cake photo"><img src="assets/images/gallery-cake.jpg" alt="Birthday cake and candles" loading="lazy"><span>02 <i>THE CAKE</i></span></button>
+        <button class="gallery-card reveal" type="button" data-gallery="assets/images/gallery-guests.jpg" aria-label="Open party gathering photo"><img src="assets/images/gallery-guests.jpg" alt="Friends gathering at the celebration" loading="lazy"><span>03 <i>THE PEOPLE</i></span></button>
+        <button class="gallery-card gallery-wide reveal" type="button" data-gallery="assets/images/gallery-flowers.jpg" aria-label="Open candle and flowers photo"><img src="assets/images/gallery-flowers.jpg" alt="Flowers and candlelit table" loading="lazy"><span>04 <i>THE DETAILS</i></span></button>
+      </div>
+    </section>
+
+    <section class="location-section section-pad" id="location">
+      <div class="section-index reveal"><span>06</span><i></i><span data-i18n="locationIndex">ՈՐՏԵՂ ԵՆՔ ՀԱՆԴԻՊՈՒՄ</span></div>
+      <div class="location-layout">
+        <div class="location-copy reveal"><p class="eyebrow" data-i18n="locationEyebrow">THE PLACE</p><h2 class="section-title" data-i18n="locationTitle">Հանդիպում ենք Երևանում</h2><p class="location-name" id="venueName">The Garden · Yerevan</p><p class="location-address" id="venueAddress">Yerevan, Armenia</p><div class="location-actions"><a class="button button-outline" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=Yerevan%2C%20Armenia" target="_blank" rel="noopener"><span data-i18n="mapButton">ԲԱՑԵԼ ՔԱՐՏԵԶԸ</span><span>↗</span></a><button class="text-button" id="copyAddress" type="button" data-i18n="copyAddress">Պատճենել հասցեն</button><button class="text-button" id="calendarButton" type="button" data-i18n="calendarButton">ՊԱՀՊԱՆԵԼ ՕՐԸ</button></div><p class="location-disclaimer" data-i18n="locationNote">Վայրը ցուցադրական է․ վերջնական հասցեն փոխիր event.config.js ֆայլում։</p></div>
+        <div class="location-card reveal"><div class="location-card-top"><span>YEREVAN / ARMENIA</span><span>40°10' N 44°30' E</span></div><div class="location-orbit"><span class="orbit-ring orbit-one"></span><span class="orbit-ring orbit-two"></span><span class="orbit-dot">✦</span><span class="orbit-label">THE NIGHT<br>STARTS HERE</span></div><div class="location-card-bottom"><span>17 JULY 2027</span><span>19:00 → LATE</span></div></div>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="rsvp-glow" aria-hidden="true"></div>
+      <div class="section-index reveal"><span>07</span><i></i><span data-i18n="rsvpIndex">ՔՈ ՊԱՏԱՍԽԱՆԸ</span></div>
+      <div class="rsvp-layout">
+        <div class="rsvp-intro reveal"><p class="eyebrow"><span data-i18n="rsvpEyebrow">KINDLY REPLY BY</span> <span id="replyByLabel">10 JULY</span></p><h2 class="rsvp-title"><span data-i18n="rsvpTitleLine1">Կլինե՞ս</span><br><em data-i18n="rsvpTitleLine2">մեզ հետ։</em></h2><p data-i18n="rsvpCopy">Քո ներկայությունը այս երեկոյի ամենալավ նվերն է։ Խնդրում եմ հաստատիր մասնակցությունդ մինչև հուլիսի 10-ը։</p><div class="rsvp-stamp"><span>RSVP</span><b>✦</b><small>17 / 07 / 2027</small></div></div>
+        <form class="rsvp-form reveal" id="rsvpForm">
+          <label><span data-i18n="formName">ՔՈ ԱՆՈՒՆԸ</span><input type="text" name="name" autocomplete="name" placeholder="Name" required maxlength="80"></label>
+          <label><span data-i18n="formPhone">ՀԵՌԱԽՈՍ (ԸՍՏ ՑԱՆԿՈՒԹՅԱՆ)</span><input type="tel" name="phone" autocomplete="tel" placeholder="+374 ..." maxlength="32"></label>
+          <fieldset><legend data-i18n="formAttendance">ԿՄԻԱՆԱ՞Ս ՄԵԶ</legend><label class="radio-row"><input type="radio" name="attendance" value="yes" checked><span data-i18n="formYes">Այո, անպայման։</span></label><label class="radio-row"><input type="radio" name="attendance" value="no"><span data-i18n="formNo">Ցավոք, չեմ կարողանա։</span></label></fieldset>
+          <label><span data-i18n="formGuests">ՀՅՈՒՐԵՐԻ ՔԱՆԱԿԸ</span><select name="guests"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+          <label><span data-i18n="formNote">ՓՈՔՐԻԿ ՆՇՈՒՄ (ԸՍՏ ՑԱՆԿՈՒԹՅԱՆ)</span><textarea name="note" rows="2" maxlength="300" placeholder="... "></textarea></label>
+          <button class="button button-gold submit-button" type="submit"><span data-i18n="formSubmit">ՈՒՂԱՐԿԵԼ ՊԱՏԱՍԽԱՆԸ</span><span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-footnote" data-i18n="formFootnote">Դեմո տարբերակում պատասխանը պահվում է միայն այս սարքի բրաուզերում։</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">AFTERGLOW<span>✦</span></a>
+    <p data-i18n="footerText">Կհանդիպենք այնտեղ, որտեղ գիշերը նոր է սկսվում։</p>
+    <div class="footer-bottom"><span>ARPI · 25</span><a href="#top" data-i18n="backTop">ՎԵՐԵՎ ↑</a><span>MADE WITH ♥</span></div>
+  </footer>
+
+  <audio id="bgMusic" preload="none" loop>
+    <source src="music.mp3.mp3" type="audio/mpeg">
+  </audio>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Expanded gallery image">
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
