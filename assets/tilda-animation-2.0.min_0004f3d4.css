@@ -1,0 +1,13 @@
+/* Local animation compatibility layer for the saved Tilda page. */
+.t-animate{opacity:0;transition:opacity 1s ease,transform 1s ease;will-change:opacity,transform}
+.t-animate.t-animate_started{opacity:1;transform:none}
+.t-animate[data-animate-style="fadein"]{transform:translateY(0)}
+.t-animate[data-animate-style="fadeinup"]{transform:translateY(35px)}
+.t-animate[data-animate-style="fadeindown"]{transform:translateY(-35px)}
+.t-animate[data-animate-style="fadeinleft"]{transform:translateX(-35px)}
+.t-animate[data-animate-style="fadeinright"]{transform:translateX(35px)}
+.t-animate[data-animate-style="zoomin"]{transform:scale(.92)}
+.t-animate[data-animate-style="zoomin"].t-animate_started{transform:scale(1)}
+.t-animate[data-animate-style="fadeinup"].t-animate_started,.t-animate[data-animate-style="fadeindown"].t-animate_started,.t-animate[data-animate-style="fadeinleft"].t-animate_started,.t-animate[data-animate-style="fadeinright"].t-animate_started{transform:translate(0,0)}
+.t-animate_wait{opacity:0!important}
+@media (prefers-reduced-motion:reduce){.t-animate{transition:none!important;transform:none!important;opacity:1!important}}

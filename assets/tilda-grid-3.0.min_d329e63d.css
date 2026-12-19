@@ -1,0 +1,15 @@
+/* Local Tilda-compatible grid subset used by this invitation. */
+*{box-sizing:border-box}
+.t-container,.t-container_100{margin-left:auto;margin-right:auto;width:100%}
+.t-container{max-width:1200px}
+.t-container_100{max-width:100%}
+.t-container:before,.t-container:after,.t-container_100:before,.t-container_100:after{display:table;content:" "}
+.t-container:after,.t-container_100:after{clear:both}
+.t-col{display:inline;float:left;margin-left:20px;margin-right:20px}
+.t-col_12{width:1160px}.t-col_11{width:1060px}.t-col_10{width:960px}.t-col_9{width:860px}.t-col_8{width:760px}.t-col_7{width:660px}.t-col_6{width:560px}.t-col_5{width:460px}.t-col_4{width:360px}.t-col_3{width:260px}.t-col_2{width:160px}.t-col_1{width:60px}
+.t-prefix_1{margin-left:120px}.t-prefix_2{margin-left:220px}.t-prefix_3{margin-left:320px}.t-prefix_4{margin-left:420px}
+.t-width{width:100%;max-width:1200px;margin-left:auto;margin-right:auto}
+.t-width_100{max-width:100%}
+@media screen and (max-width:1200px){.t-container{max-width:960px}.t-col_12{width:920px}.t-col_11{width:840px}.t-col_10{width:760px}.t-col_9{width:680px}.t-col_8{width:600px}.t-col_7{width:520px}.t-col_6{width:440px}.t-col_5{width:360px}.t-col_4{width:280px}.t-col_3{width:200px}.t-col_2{width:120px}.t-col_1{width:40px}.t-prefix_1{margin-left:100px}.t-prefix_2{margin-left:180px}.t-prefix_3{margin-left:260px}.t-prefix_4{margin-left:340px}}
+@media screen and (max-width:980px){.t-container{max-width:640px}.t-col_12{width:600px}.t-col_11{width:550px}.t-col_10{width:500px}.t-col_9{width:450px}.t-col_8{width:400px}.t-col_7{width:350px}.t-col_6{width:300px}.t-col_5{width:250px}.t-col_4{width:200px}.t-col_3{width:150px}.t-col_2{width:100px}.t-col_1{width:50px}.t-prefix_1{margin-left:70px}.t-prefix_2{margin-left:120px}.t-prefix_3{margin-left:170px}.t-prefix_4{margin-left:220px}}
+@media screen and (max-width:640px){.t-container,.t-container_100{width:100%;max-width:100%;padding-left:20px;padding-right:20px}.t-col{display:block;float:none;width:100%;max-width:100%;margin-left:0;margin-right:0}.t-prefix_1,.t-prefix_2,.t-prefix_3,.t-prefix_4{margin-left:0}.t-width{width:100%;max-width:100%}}

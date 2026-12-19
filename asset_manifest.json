@@ -1,0 +1,299 @@
+{
+  "project": "Wedding invitation — Armenian, localized offline build",
+  "source_file": "Дизайн №6.html",
+  "download_note": "All images, SVGs, the MP3, fonts, CSS and JavaScript required for the visual invitation are included locally. The CDN grid/animation styles were replaced with validated local compatibility CSS. The RSVP form in the provided source has no connected submission provider.",
+  "assets": [
+    {
+      "url": "https://static.tildacdn.com/tild3433-6535-4766-b735-343065643763/Elena__Anton.svg",
+      "kind": "image",
+      "filename": "Elena__Anton_f7d5cb82.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3165-3032-4961-b231-383838623735/JUN_19_2026.svg",
+      "kind": "image",
+      "filename": "JUN_19_2026_b4d6f21d.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6638-6236-4861-b136-316363383361/day.svg",
+      "kind": "image",
+      "filename": "day_015a3ded.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6534-3062-4336-a364-646164323832/WEDDING.svg",
+      "kind": "image",
+      "filename": "WEDDING_10a27436.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6265-6632-4134-b039-306330363334/telegram-cloud-docum.png",
+      "kind": "image",
+      "filename": "telegram-cloud-docum_60fdc1c7.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3132-3931-4032-b565-313830353039/1052268563.svg",
+      "kind": "image",
+      "filename": "1052268563_02a1f5fa.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6138-6632-4963-b633-343138626363/871cb67a.svg",
+      "kind": "image",
+      "filename": "871cb67a_438cea10.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3538-3933-4331-b638-306565343037/f9ba7ddb.svg",
+      "kind": "image",
+      "filename": "f9ba7ddb_0b9edef7.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3637-3531-4239-b666-616664396566/499efabd.svg",
+      "kind": "image",
+      "filename": "499efabd_a95d7411.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6133-3665-4137-b235-363064643466/photo.svg",
+      "kind": "image",
+      "filename": "photo_edc93390.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6261-6535-4463-a138-343834303638/_________________.svg",
+      "kind": "image",
+      "filename": "resource_70f06de5.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3539-6164-4532-b533-643232363166/Group_1000011222.svg",
+      "kind": "image",
+      "filename": "Group_1000011222_5e105a9b.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3234-6137-4637-a232-346439396162/Group_1000011223.svg",
+      "kind": "image",
+      "filename": "Group_1000011223_1a1f8e10.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3465-3631-4937-b338-653563633433/Group_1000011224.svg",
+      "kind": "image",
+      "filename": "Group_1000011224_59a12cc2.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3035-6236-4664-b732-396137396133/Group_1000011225.svg",
+      "kind": "image",
+      "filename": "Group_1000011225_648f49b6.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3836-3933-4637-a435-613066373838/4b2666a5.svg",
+      "kind": "image",
+      "filename": "4b2666a5_27f8417e.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3932-6462-4333-b733-396134313863/___-____17__.svg",
+      "kind": "image",
+      "filename": "-____17_f696a39d.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3062-3061-4736-b232-333162323163/_______________.svg",
+      "kind": "image",
+      "filename": "resource_02ad96a8.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6432-6531-4739-a130-303933333966/_Novo.svg",
+      "kind": "image",
+      "filename": "Novo_dcabd21d.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3238-3938-4065-a363-613138376439/Group_1000011220.png",
+      "kind": "image",
+      "filename": "Group_1000011220_33b4e393.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6161-6265-4364-b930-363335653333/Group_1000011226.svg",
+      "kind": "image",
+      "filename": "Group_1000011226_d00e0c45.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3164-3134-4238-b336-353837653232/image_2438.png",
+      "kind": "image",
+      "filename": "image_2438_75433b86.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6232-6464-4639-b334-346430303062/Location.svg",
+      "kind": "image",
+      "filename": "Location_3d9b9dbc.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3462-6536-4134-a538-313535386365/Group_1000011227.svg",
+      "kind": "image",
+      "filename": "Group_1000011227_07df04ca.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3837-6131-4238-b934-376363323631/photo.svg",
+      "kind": "image",
+      "filename": "photo_409c8720.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6235-6535-4931-b462-373534316536/Group_1000011107.svg",
+      "kind": "image",
+      "filename": "Group_1000011107_f8f5e30f.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3362-6265-4065-b539-633932366262/Group_1000011221.svg",
+      "kind": "image",
+      "filename": "Group_1000011221_87156065.svg"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3930-6463-4332-b737-383630643431/Mask_group-1.png",
+      "kind": "image",
+      "filename": "Mask_group-1_e267f450.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild6161-3361-4334-a338-653366636638/Mask_group.png",
+      "kind": "image",
+      "filename": "Mask_group_1755ca9e.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/img/tildacopy.png",
+      "kind": "image",
+      "filename": "tildacopy_8a6cf562.png"
+    },
+    {
+      "url": "https://static.tildacdn.com/tild3830-3138-4531-a133-346265356461/Mask_groups.jpg",
+      "kind": "image",
+      "filename": "Mask_groups_163eb523.jpg"
+    },
+    {
+      "url": "https://dl.dropbox.com/scl/fi/dqkxip4xcps23sv02f3xd/3002_-_Zvjozdy_v_luzhakh_48202505.mp3?rlkey=wc8p66mtwhdk2tedyx7p7iyww&st=wd7ej9mp&dl=0",
+      "kind": "audio",
+      "filename": "wedding-background-song.mp3"
+    },
+    {
+      "url": "https://static.tildacdn.com/img/tildafavicon.ico",
+      "kind": "image",
+      "filename": "tildafavicon_2e60c8fd.ico"
+    },
+    {
+      "url": "https://static.tildacdn.com/css/tilda-grid-3.0.min.css",
+      "kind": "css",
+      "filename": "tilda-grid-3.0.min_d329e63d.css"
+    },
+    {
+      "url": "https://static.tildacdn.com/ws/project25081303/tilda-blocks-page143785036.min.css?t=1795806929",
+      "kind": "css",
+      "filename": "tilda-blocks-page143785036.min_5f251bf7.css"
+    },
+    {
+      "url": "https://static.tildacdn.com/css/tilda-animation-2.0.min.css",
+      "kind": "css",
+      "filename": "tilda-animation-2.0.min_0004f3d4.css"
+    },
+    {
+      "url": "https://static.tildacdn.com/css/tilda-forms-1.0.min.css",
+      "kind": "css",
+      "filename": "tilda-forms-1.0.min_fa470f65.css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swaprel=stylesheet",
+      "kind": "css",
+      "filename": "css2_d5d3f209.css"
+    },
+    {
+      "url": "https://static.tildacdn.com/css/fonts-tildasans.css",
+      "kind": "css",
+      "filename": "fonts-tildasans_750caeab.css"
+    },
+    {
+      "url": "https://neo.tildaapi.com/js/tilda-fallback-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-fallback-1.0.min_55277905.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-polyfill-1.0.min_10c37ace.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/jquery-1.10.2.min.js",
+      "kind": "js",
+      "filename": "jquery-1.10.2.min_7e97d06c.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-scripts-3.0.min.js",
+      "kind": "js",
+      "filename": "tilda-scripts-3.0.min_650635a9.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/ws/project25081303/tilda-blocks-page143785036.min.js?t=1795806929",
+      "kind": "js",
+      "filename": "tilda-blocks-page143785036.min_084da29f.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-lazyload-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-lazyload-1.0.min_4e3898e9.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-animation-2.0.min.js",
+      "kind": "js",
+      "filename": "tilda-animation-2.0.min_65742bf2.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-zero-1.2.min.js",
+      "kind": "js",
+      "filename": "tilda-zero-1.2.min_39776069.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-forms-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-forms-1.0.min_b7b4c8ea.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-animation-sbs-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-animation-sbs-1.0.min_a888ad33.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-zero-scale-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-zero-scale-1.0.min_8f3866c3.js"
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-events-1.0.min.js",
+      "kind": "js",
+      "filename": "tilda-events-1.0.min_47298d45.js"
+    }
+  ],
+  "image_aliases": {
+    "https://static.tildacdn.com/tild3433-6535-4766-b735-343065643763/Elena__Anton.svg": "Elena__Anton_f7d5cb82.svg",
+    "https://static.tildacdn.com/tild3165-3032-4961-b231-383838623735/JUN_19_2026.svg": "JUN_19_2026_b4d6f21d.svg",
+    "https://static.tildacdn.com/tild6638-6236-4861-b136-316363383361/day.svg": "day_015a3ded.svg",
+    "https://static.tildacdn.com/tild6534-3062-4336-a364-646164323832/WEDDING.svg": "WEDDING_10a27436.svg",
+    "https://thb.tildacdn.com/tild6265-6632-4134-b039-306330363334/-/resize/20x/telegram-cloud-docum.png": "telegram-cloud-docum_60fdc1c7.png",
+    "https://static.tildacdn.com/tild6265-6632-4134-b039-306330363334/telegram-cloud-docum.png": "telegram-cloud-docum_60fdc1c7.png",
+    "https://static.tildacdn.com/tild3132-3931-4032-b565-313830353039/1052268563.svg": "1052268563_02a1f5fa.svg",
+    "https://static.tildacdn.com/tild6138-6632-4963-b633-343138626363/871cb67a.svg": "871cb67a_438cea10.svg",
+    "https://static.tildacdn.com/tild3538-3933-4331-b638-306565343037/f9ba7ddb.svg": "f9ba7ddb_0b9edef7.svg",
+    "https://static.tildacdn.com/tild3637-3531-4239-b666-616664396566/499efabd.svg": "499efabd_a95d7411.svg",
+    "https://static.tildacdn.com/tild6133-3665-4137-b235-363064643466/photo.svg": "photo_edc93390.svg",
+    "https://static.tildacdn.com/tild6261-6535-4463-a138-343834303638/_________________.svg": "resource_70f06de5.svg",
+    "https://static.tildacdn.com/tild3539-6164-4532-b533-643232363166/Group_1000011222.svg": "Group_1000011222_5e105a9b.svg",
+    "https://static.tildacdn.com/tild3234-6137-4637-a232-346439396162/Group_1000011223.svg": "Group_1000011223_1a1f8e10.svg",
+    "https://static.tildacdn.com/tild3465-3631-4937-b338-653563633433/Group_1000011224.svg": "Group_1000011224_59a12cc2.svg",
+    "https://static.tildacdn.com/tild3035-6236-4664-b732-396137396133/Group_1000011225.svg": "Group_1000011225_648f49b6.svg",
+    "https://static.tildacdn.com/tild3836-3933-4637-a435-613066373838/4b2666a5.svg": "4b2666a5_27f8417e.svg",
+    "https://static.tildacdn.com/tild3932-6462-4333-b733-396134313863/___-____17__.svg": "-____17_f696a39d.svg",
+    "https://static.tildacdn.com/tild3062-3061-4736-b232-333162323163/_______________.svg": "resource_02ad96a8.svg",
+    "https://static.tildacdn.com/tild6432-6531-4739-a130-303933333966/_Novo.svg": "Novo_dcabd21d.svg",
+    "https://thb.tildacdn.com/tild3238-3938-4065-a363-613138376439/-/resize/20x/Group_1000011220.png": "Group_1000011220_33b4e393.png",
+    "https://static.tildacdn.com/tild3238-3938-4065-a363-613138376439/Group_1000011220.png": "Group_1000011220_33b4e393.png",
+    "https://static.tildacdn.com/tild6161-6265-4364-b930-363335653333/Group_1000011226.svg": "Group_1000011226_d00e0c45.svg",
+    "https://thb.tildacdn.com/tild3164-3134-4238-b336-353837653232/-/resize/20x/image_2438.png": "image_2438_75433b86.png",
+    "https://static.tildacdn.com/tild3164-3134-4238-b336-353837653232/image_2438.png": "image_2438_75433b86.png",
+    "https://static.tildacdn.com/tild6232-6464-4639-b334-346430303062/Location.svg": "Location_3d9b9dbc.svg",
+    "https://static.tildacdn.com/tild3462-6536-4134-a538-313535386365/Group_1000011227.svg": "Group_1000011227_07df04ca.svg",
+    "https://static.tildacdn.com/tild3837-6131-4238-b934-376363323631/photo.svg": "photo_409c8720.svg",
+    "https://static.tildacdn.com/tild6235-6535-4931-b462-373534316536/Group_1000011107.svg": "Group_1000011107_f8f5e30f.svg",
+    "https://static.tildacdn.com/tild3362-6265-4065-b539-633932366262/Group_1000011221.svg": "Group_1000011221_87156065.svg",
+    "https://thb.tildacdn.com/tild3930-6463-4332-b737-383630643431/-/resize/20x/Mask_group-1.png": "Mask_group-1_e267f450.png",
+    "https://static.tildacdn.com/tild3930-6463-4332-b737-383630643431/Mask_group-1.png": "Mask_group-1_e267f450.png",
+    "https://thb.tildacdn.com/tild6161-3361-4334-a338-653366636638/-/resize/20x/Mask_group.png": "Mask_group_1755ca9e.png",
+    "https://static.tildacdn.com/tild6161-3361-4334-a338-653366636638/Mask_group.png": "Mask_group_1755ca9e.png",
+    "https://static.tildacdn.com/img/tildacopy.png": "tildacopy_8a6cf562.png"
+  }
+}

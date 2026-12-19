@@ -1,0 +1,2 @@
+/* Local fallback: the page's custom Jun, Classicaone and SuisseIntl fonts are bundled separately. */
+.t-text,.t-title,.t-descr,.t-btn,.t-input,.t-select,.t-input-error,.t-form__errorbox-wrapper,.t-form__errorbox-text,.t-form__successbox{font-family:Arial,Helvetica,sans-serif}
